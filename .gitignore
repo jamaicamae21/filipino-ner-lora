@@ -218,3 +218,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project datasets and generated files
+data/
+models/
+checkpoints/
+results/
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
