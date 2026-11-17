@@ -1,0 +1,13 @@
+category,gold_type,predicted_type,count
+type_error,ORG,PER,3
+type_error,PER,LOC,5
+type_error,ORG,LOC,4
+type_error,PER,ORG,1
+type_error,LOC,PER,1
+type_error,LOC,ORG,1
+missed,PER,,70
+missed,ORG,,73
+missed,LOC,,37
+spurious,,PER,29
+spurious,,LOC,33
+spurious,,ORG,56

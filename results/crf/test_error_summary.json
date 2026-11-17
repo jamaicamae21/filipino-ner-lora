@@ -1,0 +1,19 @@
+{
+  "split": "test",
+  "evaluation": "exact_match_entities",
+  "correct": 1325,
+  "missed": 254,
+  "spurious": 192,
+  "per_entity": {
+    "LOC_correct": 322,
+    "PER_spurious": 54,
+    "ORG_correct": 269,
+    "PER_correct": 734,
+    "LOC_spurious": 66,
+    "PER_missed": 99,
+    "LOC_missed": 61,
+    "ORG_missed": 94,
+    "ORG_spurious": 72
+  },
+  "sentences_with_errors": 266
+}
