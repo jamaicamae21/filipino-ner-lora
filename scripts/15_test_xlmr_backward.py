@@ -4,6 +4,7 @@ from pathlib import Path
 
 import torch
 from datasets import load_from_disk
+from datasets.features import features
 from peft import LoraConfig, TaskType, get_peft_model
 from transformers import (
     AutoModelForTokenClassification,
@@ -22,6 +23,19 @@ label_names = [
     "B-ORG", "I-ORG",
     "B-LOC", "I-LOC"
 ]
+
+# Check GPU availability
+device = torch.device(
+    "cuda" if torch.cuda.is_available() else "cpu"
+)
+
+print(f"Device: {device}")
+
+if torch.cuda.is_available():
+    print(f"GPU: {torch.cuda.get_device_name(0)}")
+
+# Compatibility mapping for legacy serialized List features
+features._FEATURE_TYPES["List"] = features.Sequence
 
 # Load processed data
 dataset = load_from_disk(str(dataset_path))
@@ -53,6 +67,7 @@ lora_config = LoraConfig(
 )
 
 model = get_peft_model(model, lora_config)
+model = model.to(device)
 model.train()
 
 # Prepare one small training batch
@@ -65,6 +80,11 @@ batch = collator([
     dataset["train"][0],
     dataset["train"][1]
 ])
+
+batch = {
+    key: value.to(device)
+    for key, value in batch.items()
+}
 
 # Use AdamW to update trainable parameters
 optimizer = torch.optim.AdamW(

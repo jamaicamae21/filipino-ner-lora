@@ -1,0 +1,10 @@
+﻿model,seed,CORRECT,FALSE_NEGATIVE,FALSE_POSITIVE
+mdeberta,42,1397,182,211
+mdeberta,123,1400,179,215
+mdeberta,456,1402,177,215
+sealion_modernbert,42,1389,190,280
+sealion_modernbert,123,1377,202,276
+sealion_modernbert,456,1382,197,255
+xlm_roberta,42,1394,185,199
+xlm_roberta,123,1409,170,229
+xlm_roberta,456,1400,179,212

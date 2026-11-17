@@ -4,9 +4,14 @@ import gc
 import torch
 from transformers import AutoModelForTokenClassification
 
-# Test the first pretrained model
-model_name = "FacebookAI/xlm-roberta-base"
+# Model checkpoints
+models = {
+    "XLM-RoBERTa": "FacebookAI/xlm-roberta-base",
+    "mDeBERTa": "microsoft/mdeberta-v3-base",
+    "SEA-LION ModernBERT": "aisingapore/SEA-LION-ModernBERT-300M"
+}
 
+# NER labels
 label_names = [
     "O",
     "B-PER",
@@ -27,29 +32,52 @@ label2id = {
     for i, label in enumerate(label_names)
 }
 
-print(f"Loading pretrained model: {model_name}")
+# Device
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-# Load pretrained encoder and initialize NER classification head
-model = AutoModelForTokenClassification.from_pretrained(
-    model_name,
-    num_labels=len(label_names),
-    id2label=id2label,
-    label2id=label2id
-)
+print(f"Device: {device}")
 
-print(f"Model architecture: {model.config.model_type}")
-print(f"Number of labels: {model.config.num_labels}")
-print(f"Device: {next(model.parameters()).device}")
+if torch.cuda.is_available():
+    print(f"GPU: {torch.cuda.get_device_name(0)}")
 
-# Count model parameters
-total_params = sum(
-    parameter.numel()
-    for parameter in model.parameters()
-)
+# Test pretrained loading for each model
+for model_name, checkpoint in models.items():
 
-print(f"Total parameters: {total_params:,}")
-print("Pretrained model loading: PASS")
+    print(f"\nMODEL: {model_name}")
+    print(f"Checkpoint: {checkpoint}")
 
-# Release model memory
-del model
-gc.collect()
+    try:
+        model = AutoModelForTokenClassification.from_pretrained(
+            checkpoint,
+            num_labels=len(label_names),
+            id2label=id2label,
+            label2id=label2id
+        )
+
+        print(f"Architecture: {model.config.model_type}")
+        print(f"Number of labels: {model.config.num_labels}")
+        print(f"Device: {next(model.parameters()).device}")
+
+        total_params = sum(
+            parameter.numel()
+            for parameter in model.parameters()
+        )
+
+        print(f"Total parameters: {total_params:,}")
+        print("Pretrained model loading: PASS")
+
+        del model
+        gc.collect()
+
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+
+    except Exception as error:
+        print("Pretrained model loading: FAILED")
+        print(f"Error type: {type(error).__name__}")
+        print(str(error))
+
+        gc.collect()
+
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
