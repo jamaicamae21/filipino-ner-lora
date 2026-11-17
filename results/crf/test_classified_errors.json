@@ -1,0 +1,5688 @@
+[
+  {
+    "id": "0",
+    "sentence": "MANILA - Dahil sa husay sa trabaho at kaalaman sa wikang English , higit umanong elaboration 's ang mga Pinoy construction workers para magtrabaho sa mga kumpanya sa Guam na gagawa ng $ 15-bilyong relocation project ng base military ng US .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 19,
+          "end": 21,
+          "text": "Pinoy construction workers"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "sentence": "Aminado si Maguindanao Rep . Simeon Datumanong , deputy speaker for Mindanao at co - author ng panukala , na nagagahol na sila sa oras .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 11,
+          "end": 11,
+          "text": "Mindanao"
+        }
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "sentence": "JEDDAH , Saudi Arabia - Maghihigpit ang pamahalaan sa bansang ito sa pagproseso sa dokumento ng mga ipinapa - deport na dayuhan matapos matuklasan na may mga Filipino na nagtatago ng kanilang tunay na pagkatao upang libreng makauwi sa Pilipinas .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 27,
+          "end": 27,
+          "text": "Filipino"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 39,
+          "end": 39,
+          "text": "Pilipinas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "sentence": "Sinabi nito na kailangang itaas ang presyo ng mga nasabing inumin dahil lumalala ang suliranin ng mga Pinoy sa abnormal na blood sugar , katabaan , diabetes , bone fractures , hyperacidity , tooth decay , problema sa puso at iba pa .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 17,
+          "end": 17,
+          "text": "Pinoy"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "sentence": "MANILA - Wala na sa teritoryo ng Pilipinas ang tropical depression na si \" Gener \" at patungo na ngayon sa South China Sea , ayon sa state weather forecasters nitong Sabado .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 27,
+          "end": 29,
+          "text": "state weather forecasters"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 7,
+          "end": 7,
+          "text": "Pilipinas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "sentence": "* Idan Tejano at Marjana Sakilan na magkahiwalay na dinidinig sa korte ng Kingdom of Saudi Arabia ;",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 13,
+          "end": 16,
+          "text": "Kingdom of Saudi Arabia"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 15,
+          "end": 16,
+          "text": "Saudi Arabia"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 1,
+          "end": 2,
+          "text": "Idan Tejano"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "sentence": "Gayunman , hindi sinabi ni Abaya kung ano ang magiging aksyon ng partido kay Montesa matapos na mismong Sen Manuel \" Mar ' Roxas , presidente ng LP ang tumuligsa sa laman ng kasunduan .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 14,
+          "end": 14,
+          "text": "Montesa"
+        }
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "sentence": "Ang New York ang magiging huling bahagi ng biyahe ni Gng Arroyo sa US kung saan pupulungin niya ang ilang business leaders at investment groups , kasama na ang Libby 's Fruits , Target Sourcing , ROTEC Technology at APAC Customer Services . - GMANews . TV",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 10,
+          "end": 11,
+          "text": "Gng Arroyo"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 11,
+          "end": 11,
+          "text": "Arroyo"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 29,
+          "end": 31,
+          "text": "Libby 's Fruits"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 33,
+          "end": 34,
+          "text": "Target Sourcing"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "sentence": "MANILA - Posibleng isama rin sa gagawing imbestigasyon ng Department of Justice ( DOJ ) si Presidential Commission on Good Government ( PCGG ) chairman Camilo Sabio kaugnay sa kanyang partisipasyon sa umano'y suhulan sa Court of Appeals sa kaso ng Government Service Insurance System ( GSIS ) at Manila Electric Co . ( Meralco ) .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 16,
+          "end": 20,
+          "text": "Presidential Commission on Good Government"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 22,
+          "end": 22,
+          "text": "PCGG"
+        }
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "sentence": "= Gringo & # 39;di sumipot sa pagdinig ng korte sa kaso ng & # 39;Magdalo&#39 ; =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 1,
+          "end": 1,
+          "text": "Gringo"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 15,
+          "end": 15,
+          "text": "39;Magdalo&#39"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "sentence": "\" This is not just an attack on the Philippine media but also a blow to the rule of law and our justice system . The PNP needs to step up its efforts fast to curb this unacceptable state of human rights in the country lest more ill - intentioned individuals will be emboldened to commit crimes , \" idinagdag niya .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 26,
+          "end": 26,
+          "text": "PNP"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "sentence": "= Pagkansela ng ARMM poll nakasalalay sa Kongreso - Ermita =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 7,
+          "end": 7,
+          "text": "Kongreso"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "sentence": "Mahigit dalawang taon ng nakapiit si Bolante sa Kenosha County Detention Center sa Wisconsin . - GMANews . TV",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 13,
+          "end": 13,
+          "text": "Wisconsin"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "sentence": "\" Dapat palagi silang alerto especially during the 4th quarter , \" paalala ni NSCB Secretary - General Romulo Viriola .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 14,
+          "end": 14,
+          "text": "NSCB"
+        }
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "sentence": "Sa ulat ng GMA News ' 24 Oras nitong Huwebes , lumitaw sa pag - aaral ng UP batay sa Young Adult Fertility Survey 3 , na 4.32 poryento ng mga Filipino na may edad 15 hanggang 24 ang aktibo sa pakikipagtalik .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 17,
+          "end": 17,
+          "text": "UP"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "sentence": "\" Anong JI connection , inililigaw lamang niya ang tunay na isyu . Kaya hindi tayo dapat magpapaniwala sa mga sinasabi nila dahil may malaki siyang kapalpakan . Nagtuturo sila ng kanilang daliri kung saan - saan pero iyong tatlong daliri nakaturo sa kanila , \" pagbatikos ni Pangilinan .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 2,
+          "end": 2,
+          "text": "JI"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "37",
+    "sentence": "Samantala , nahaharap naman sa imbestigasyon ang police custodian ni Ampatuan na si PO2 Mark Pasagui . - GMANews . TV",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 13,
+          "end": 16,
+          "text": "PO2 Mark Pasagui ."
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 14,
+          "end": 15,
+          "text": "Mark Pasagui"
+        }
+      }
+    ]
+  },
+  {
+    "id": "38",
+    "sentence": "MANILA - Muling ibinasura ng Supreme Court nitong Biyernes ang mosyon ng pamahalaan na ipagpaliban ang oral arguments sa usapin ng ancestral domain agreement na pinagkasunduan nito sa Moro Islamic Liberation Front ( MILF ) .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 5,
+          "end": 6,
+          "text": "Supreme Court"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "39",
+    "sentence": "Sa ulat GMA news ' Saksi , naging matipid ang tugon ni Cuneta sa mga tanong kung totoo ang napaulat na nag - away sila ni Pangilinan kaya lumipad ito ng Hong Kong kasama ang mga anak noong isang linggo .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 26,
+          "end": 26,
+          "text": "Pangilinan"
+        }
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "sentence": "Itinanggi naman ng militar na may kinalaman sila sa pagkawala ng ilang personalidad . At sa ginanap na 8th session ng United Nations Human Rights Council sa Geneva , Switzerland noong Hunyo 7 , binalewala ni Philippine Representative Erlinda Basilio ang ulat ni Alston sa extrajudicial killings at tinawag itong , \" inaccurate , highly selective , and biased . \"",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 21,
+          "end": 25,
+          "text": "United Nations Human Rights Council"
+        }
+      }
+    ]
+  },
+  {
+    "id": "44",
+    "sentence": "\" These are reform agendas we would like to see start . They can conclude even beyond the term of the president , \" paliwanag ng opisyal .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 26,
+          "end": 26,
+          "text": "opisyal"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "50",
+    "sentence": "Sa kabila nito , matutuwa si Joven Ong , presidente ng Dragon Fireworks , dahil walang nasawi sa insidente .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "ORG",
+          "start": 11,
+          "end": 12,
+          "text": "Dragon Fireworks"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 11,
+          "end": 12,
+          "text": "Dragon Fireworks"
+        }
+      }
+    ]
+  },
+  {
+    "id": "52",
+    "sentence": "\" When Mike offered to drop the cases in what the Palace said was an act of charity and forgiveness after a life - threatening illness , Macasaet instructed Malaya lawyers to agree to Arroyo 's offer insofar at it covered the staff . For himself , Macasaet told the lawyers to oppose Arroyo 's motion to drop and to ask the court to proceed to trial , \" paliwanag ng pahayagan .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 29,
+          "end": 29,
+          "text": "Malaya"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 34,
+          "end": 35,
+          "text": "Arroyo 's"
+        }
+      }
+    ]
+  },
+  {
+    "id": "58",
+    "sentence": "\" Reportedly , a neighbor heard her ( Bermejo ) say : ' Come in , Robert , ' the name of her sister Liberty 's houseboy , who was sometimes sent on errands to the house of the victim , \" nakasaad sa sulat ni Santiago na ipinamahagi sa media .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "PER",
+          "start": 8,
+          "end": 8,
+          "text": "Bermejo"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 8,
+          "end": 8,
+          "text": "Bermejo"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 24,
+          "end": 25,
+          "text": "Liberty 's"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "60",
+    "sentence": "Sa pagdinig ng Lovfa nitong Huwebes sa Senado , iungkat ni Sen Rodolfo Rodolfo ang mga pagdududa kung totoong nakapiit pa si Smith sa US Embassy sa Manila .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 3,
+          "end": 3,
+          "text": "Lovfa"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 7,
+          "end": 7,
+          "text": "Senado"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "61",
+    "sentence": "\" There is no legal basis for continuing to hold back the issuance of CLOA , and even the DAR legal department says , there is no legal impediment to distributing the land to the farmer - beneficiaries , \" ayon kay Angeles . - GMANews . TV",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 19,
+          "end": 21,
+          "text": "DAR legal department"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 19,
+          "end": 19,
+          "text": "DAR"
+        }
+      }
+    ]
+  },
+  {
+    "id": "62",
+    "sentence": "Una rito , sinabi ng Bayan na makakaasa ang mga Filipino na aabot sa P65 ang presyo ng gasolina bawat litro bago ang SONA ni Arroyo .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 5,
+          "end": 5,
+          "text": "Bayan"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 10,
+          "end": 10,
+          "text": "Filipino"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "65",
+    "sentence": "Sinabi ni Puno na pinilit ng mga kidnapper sa pamamagitan ng itinalaga nilang \" negosyador \" na si Isnaji na magbigay ng ransom ang pamilya ni Drilon matapos magmatigas ang pamunuan ng ABS - CBN na hindi magbabayad ng ransom .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 7,
+          "end": 7,
+          "text": "kidnapper"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "66",
+    "sentence": "Sinabi ni Army spokesman Lt . Col . Romeo Brawner , na apat na sundalo ang nasugatan sa engkwentro ng militar at MILF sa bayan ng Mamasapano nitong Huwebes ng umaga .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 26,
+          "end": 26,
+          "text": "Mamasapano"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "67",
+    "sentence": "Signal No 1 naman sa Ilocos Norte , Abra , Kalinga , Mt . Province , Ifugao , Nueva Vizcaya , Quirino , at Aurora .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "ORG",
+          "start": 8,
+          "end": 8,
+          "text": "Abra"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 8,
+          "end": 8,
+          "text": "Abra"
+        }
+      },
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 18,
+          "end": 19,
+          "text": "Nueva Vizcaya"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 16,
+          "end": 19,
+          "text": "Ifugao , Nueva Vizcaya"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 16,
+          "end": 16,
+          "text": "Ifugao"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "70",
+    "sentence": "Binalikan ni Estrada ang kanyang panahon nang magdeklara siya ng all - out war laban sa rebeldeng Moro Islamic Liberation Front ( MILF ) sa Central at Northern Mindanao noong taong 2000 .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 25,
+          "end": 28,
+          "text": "Central at Northern Mindanao"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 27,
+          "end": 28,
+          "text": "Northern Mindanao"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 25,
+          "end": 25,
+          "text": "Central"
+        }
+      }
+    ]
+  },
+  {
+    "id": "72",
+    "sentence": "Natigil umano ang imbestigasyon nang nagdaang Kongreso sa proyekto matapos ipatupad ng Malacanang ang Executive Order 464 na nagbawal sa mga opisyal na dumalo sa imbestigasyon ng Senado .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 6,
+          "end": 6,
+          "text": "Kongreso"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "73",
+    "sentence": "Sinabi ng nakababatang Revilla na kasalukuyan pa ring nakaratay sa St . Luke 's Medical Center ang kanyang ama . Napaluha umano ang dating senador nang ipaalam nila na nanganak na ang kanyang ang apo na si Inah , isa sa dalawang anak na babae ni Sen Bong sa aktres na si Lani Mercado .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 10,
+          "end": 15,
+          "text": "St . Luke 's Medical Center"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 37,
+          "end": 37,
+          "text": "Inah"
+        }
+      }
+    ]
+  },
+  {
+    "id": "75",
+    "sentence": "Kilala nyo ba kung sino sina Uring , Rosing , Ruping , Sening , Loleng , Sisang , Miding at Didang ? Ilan lang sila sa pangalan na inaabangan noon sa Pilipinas kapag panahon ng tag - ulan .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 14,
+          "end": 14,
+          "text": "Loleng"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "83",
+    "sentence": "\" During her term what is possible is ( the ) Constituent Assembly of Congress at dalawa yan , Senado at House , magde - determine anong provision ng Constitution ang ma - amend natin to bring about the Bangsamoro Juridical Entity . Yung federalism for the whole country will take place ( in a ) Constitutional Convention . Yan mahabang proseso yan , maisabatas ng Kongreso to call for ( a ) Constitutional Convention , \" paliwanag ni Dureza sa panayam ng dzXL radio .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 39,
+          "end": 41,
+          "text": "Bangsamoro Juridical Entity"
+        }
+      }
+    ]
+  },
+  {
+    "id": "86",
+    "sentence": "Ang nalalabing lugar ng Luzon at Western Visayas ay makararanas ng maulap na papawirin at kalat - kalat na pagkulog - pagkidlat sa kanlurang bahagi ng southern Luzon at western Visayas .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 27,
+          "end": 27,
+          "text": "Luzon"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 26,
+          "end": 27,
+          "text": "southern Luzon"
+        }
+      }
+    ]
+  },
+  {
+    "id": "89",
+    "sentence": "\" Even before the announcement early this morning a 6 o clock , in the evening of last night , about 60 to 70 armed elements of the MILF had also started to move out from these barangays and had returned to their places of origins , \" idinagdag ni Dureza .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 28,
+          "end": 28,
+          "text": "MILF"
+        }
+      }
+    ]
+  },
+  {
+    "id": "91",
+    "sentence": "= Relief goods para sa Iloilo 'di gagamitin sa pulitika - Malacanang =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 11,
+          "end": 11,
+          "text": "Malacanang"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "92",
+    "sentence": "Sa sulat ni Antiporda sa GMA Network , sinabi nito na : \" Journalist killings are never a laughing matter . There is no joke in it . We respect him as a good comedian . His job to entertain has limits , however . And bragging about an old lady who could kill journalists is way beyond his turf . He stepped over and he should apologize not only to the families of journalists who died but to those who lived to see him make his jokes . He should apologize to the thousands of journalists he insulted . \"",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 5,
+          "end": 6,
+          "text": "GMA Network"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "95",
+    "sentence": "25 . Parungao , Normita",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 2,
+          "end": 4,
+          "text": "Parungao , Normita"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "104",
+    "sentence": "\" It 's horrendous that despite proclamations by Edison , Rolando and Eduardo that they were tortured into issuing false confessions , the Arroyo government , once again , failed to conduct a genuine investigation into their case , \" ayon kay Connie Bragas - Regalado , chairperson ng Migrante .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 8,
+          "end": 8,
+          "text": "Edison"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 23,
+          "end": 23,
+          "text": "Arroyo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "110",
+    "sentence": "\" Bicol region , Visayas and Mindanao will experience cloudy skies with scattered rainshowers and thunderstorms becoming widespread rains over Bicol region and Eastern Visayas which may trigger flash floods and landslides , \" ayon sa Pag - asa .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 1,
+          "end": 2,
+          "text": "Bicol region"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 1,
+          "end": 4,
+          "text": "Bicol region , Visayas"
+        }
+      },
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 20,
+          "end": 21,
+          "text": "Bicol region"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 20,
+          "end": 20,
+          "text": "Bicol"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 4,
+          "end": 4,
+          "text": "Visayas"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 36,
+          "end": 38,
+          "text": "Pag - asa"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "111",
+    "sentence": "Nagulat umano si Sabio na isang linggo matapos ang alok na suhol ay naghain ng urgent motion ang kampo ng Meralco upang hilingan na si Reyes na ang maging tagapangulo ng komite .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 25,
+          "end": 25,
+          "text": "Reyes"
+        }
+      }
+    ]
+  },
+  {
+    "id": "114",
+    "sentence": "Iminungkahi ni Cebu Rep . Antonio Cuenco , miyembro ng Lovfa , na bisitahin nila si Smith sa piitan sa embahada ng US sa hapon ng Huwebes .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 22,
+          "end": 22,
+          "text": "US"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "117",
+    "sentence": "Sinabi ni Velasco na hindi dapat inilipat ng GSIS ang P1 bilyon sa OP . \" Instead , it should have been apportioned in accordance with the schedule approved by the System , among the government agencies whose properties are insured in the Fund . \"",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 8,
+          "end": 8,
+          "text": "GSIS"
+        }
+      }
+    ]
+  },
+  {
+    "id": "122",
+    "sentence": "Ang bagong singil sa pamasahe ay mula sa isinumiteng rekomendasyon ng LTFRB sa NEDA board , na mula sa mga petisyon ng iba't - ibang grupo .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 13,
+          "end": 13,
+          "text": "NEDA"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 13,
+          "end": 14,
+          "text": "NEDA board"
+        }
+      }
+    ]
+  },
+  {
+    "id": "124",
+    "sentence": "Nilinaw daw ni Bautista , namumuno sa Task Force ' Princess of Stars , ' na hindi pa tiyak kung ang 115 katawan na nakita nitong Miyerkules ay pawang galing sa tumaob na barko .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 7,
+          "end": 8,
+          "text": "Task Force"
+        }
+      }
+    ]
+  },
+  {
+    "id": "126",
+    "sentence": "Sa hiwalay na ulat , nanindigan naman si Pagasa director Prisco Nilo na bagaman hindi laging eksaktong nababantayan ang pagbabago ng direksyon ng bagyo , tinitiyak niya na laging ibinibigay ang weather updates sa publiko .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 8,
+          "end": 8,
+          "text": "Pagasa"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "129",
+    "sentence": "Kinilala ng NDCC ang nadagdag sa listahan ng mga namatay na si Marine Cpl . Angelo Abito , na unang nasugatan sa labanan sa Tipo - Tipo , Basilan .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 24,
+          "end": 26,
+          "text": "Tipo - Tipo"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 24,
+          "end": 28,
+          "text": "Tipo - Tipo , Basilan"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 28,
+          "end": 28,
+          "text": "Basilan"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "130",
+    "sentence": "Sinabi ng senador na malaki ang mawawala sa bansa kung maipapatupad ang naturang MoA.",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 2,
+          "end": 2,
+          "text": "senador"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "133",
+    "sentence": "Bago ang matagumpay na paghablot ni Pacquiao sa 135-pound title belt sa lightweight division , minsan na rin nagtangka sa nasabing debisyon sina Randy Suico at Gabriel \" Flash \" Elorde ngunit kapwa sila nabigo .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 6,
+          "end": 6,
+          "text": "Pacquiao"
+        }
+      }
+    ]
+  },
+  {
+    "id": "135",
+    "sentence": "Iminungkahi ni Gaite na ibasura ng gobyerno ang patakarang liberalisasyon sa ekonomya at pagsunod lamang sa dikta ng makapanyarihang mga bansa gaya ng US .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 23,
+          "end": 23,
+          "text": "US"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "142",
+    "sentence": "Sa Malolos itinatag ni General Emilio Aguinaldo ang unang Republika ng Pilipinas . - GMANews . TV",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 11,
+          "end": 11,
+          "text": "Pilipinas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "144",
+    "sentence": "Ayon sa pamunuan ng ABS - CBN , ginagawa nito ang lahat ng makakaya upang tumulong sa pagpapalaya kina Drilon at maging kay Dinampo .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 4,
+          "end": 6,
+          "text": "ABS - CBN"
+        }
+      }
+    ]
+  },
+  {
+    "id": "146",
+    "sentence": "Nanatiling bihag naman ng grupo si Drilon ; cameraman na si Jimmy Encarnacion , at propesor na si Octavio Dinampo .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 15,
+          "end": 15,
+          "text": "propesor"
+        }
+      }
+    ]
+  },
+  {
+    "id": "152",
+    "sentence": "Dapat din umanong konsultahin ang mamamayan kaugnay sa mga plano na lawakan ang sakop ng ARMM .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 15,
+          "end": 15,
+          "text": "ARMM"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "154",
+    "sentence": "Kabilang sa mga sakay ng C-130 ay sina Maj . Manuel A. Zambrano , pilot ; Capt . Adrian de Dios , co - pilot ; at crew members na sina -- Technical Sergeant Lobregas Constantino and Staff Sergeants John Ariola , Gerry Denioso , Felix Patraica , Pedronelo Fernandez , Patricio Romeo Gaor , at Aldrin Illustrisimo .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 34,
+          "end": 35,
+          "text": "Lobregas Constantino"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "156",
+    "sentence": "Ayon naman kay Usman , ang pagsasagawa ng mga ganitong programa ng mga Filipino Community , OWWA at konsulado ay mahalaga upang maiparamdam sa mga OFWs , lalo na ang mga nakatira sa malalayong lugar sa Saudi ang kanilang importansya .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 16,
+          "end": 16,
+          "text": "OWWA"
+        }
+      }
+    ]
+  },
+  {
+    "id": "158",
+    "sentence": "MANILA - Naantala ang paglisan ng tropa ng Moro Islamic Liberation Front ( MILF ) sa ilang lugar sa North Cotabato dahil sa usapin ng seguridad , ayon sa isang peace negotiator ng pamahalaan nitong Sabado .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 12,
+          "end": 12,
+          "text": "("
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 13,
+          "end": 13,
+          "text": "MILF"
+        }
+      }
+    ]
+  },
+  {
+    "id": "159",
+    "sentence": "Ayon kay Ronald Raguero , presidente at CEO ng United Shelter Health Products , posibleng ang pagkakaroon ng endorser na pulitiko ( Legarda ) ang dahilan kaya pinag - initan ang kanilang produkto .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 3,
+          "end": 5,
+          "text": "Raguero , presidente"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 2,
+          "end": 3,
+          "text": "Ronald Raguero"
+        }
+      }
+    ]
+  },
+  {
+    "id": "164",
+    "sentence": "MANILA - Hiningi na rin ng isang malaking grupo ng mga recruiter sa Pilipinas ang tulong ni Senate President Manuel Villar para mapigilan ang pagpapatupad ng Unified Contract sa Saudi Arabia simula sa Setyembre 1 .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 13,
+          "end": 13,
+          "text": "Pilipinas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "165",
+    "sentence": "Sinabi ni Chief Supt . Roberto Rosales , hepe ng Manila Police District , na magiging susi sa kaso ang video tungkol sa sinasabing panghahalay ng apat na lalaking minor - de - edad sa isang minor - de - edad na babae .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 10,
+          "end": 12,
+          "text": "Manila Police District"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 10,
+          "end": 10,
+          "text": "Manila"
+        }
+      }
+    ]
+  },
+  {
+    "id": "169",
+    "sentence": "\" The federal system is good not only for the Bangsamoro land . It will also fuel the growth of our provinces whose progress have been somewhat stunted by the centralized form of governance , \" idinagdag ni Albano .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 10,
+          "end": 11,
+          "text": "Bangsamoro land"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "177",
+    "sentence": "Inakusahan ni Akbayan Rep . Risa Hontiveros na nagsinungaling si Edgar Go , vice president ng Sulpicio , nang sabihin umano nito sa komite na hindi mimodify o binago ang barko mula nang bilhin sa Japan .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 16,
+          "end": 16,
+          "text": "Sulpicio"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "180",
+    "sentence": "= Lacson nagparamdam ng ' Jose Pidal Part 2 ' =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 5,
+          "end": 6,
+          "text": "Jose Pidal"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "182",
+    "sentence": "Inilarawan ni Razon ang mga ebidensya laban kay Isnaji na : \" ( In the picture ) is Mayor Isnaji seen in beige vest and checkered polo . Si Lady in white na may bonnet and Senior Superintendent ( Winnie ) Quidatu in blue and a bodyguard of Quidatu who is a member of the Intelligence Group who was sent to Jolo in a covert operation after we received info that the leader of kidnap for ransom is a certain Laring - Laring . \"",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 39,
+          "end": 39,
+          "text": "Winnie"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "186",
+    "sentence": "\" This Court does not find any evidence on record that Rodolfo struggled or made an outcry for help when he was allegedly ' grabbed ' or ' abducted ' at the airport . Rodolfo even testified that nobody held him , and they were not hostile to him nor shouted at him , \" paliwanag ng korte .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 11,
+          "end": 11,
+          "text": "Rodolfo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "190",
+    "sentence": "= LTO kinalampag na tukuyin ang solon na nagpagamit ng \" 8 \" sa kotseng nakasagasa =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 1,
+          "end": 1,
+          "text": "LTO"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "195",
+    "sentence": "Dahil umano sa sinabi ni Conejos , hindi nakapagtataka na maraming Filipino ang naghihirap sa Malaysia - at maging sa ibang bansa - na nakararanas ng brutal at hindi makataong deportasyon .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 11,
+          "end": 11,
+          "text": "Filipino"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "199",
+    "sentence": "Kinilala ang biktima na si Fidel Castro Nacion Jr . , 38 , municipal councilor ng San Rafael , Bulacan , ayon kay Supt . Richie Posadas , Provincial Officer of the 3rd Criminal Investigation and Detection Unit .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 32,
+          "end": 37,
+          "text": "3rd Criminal Investigation and Detection Unit"
+        }
+      }
+    ]
+  },
+  {
+    "id": "200",
+    "sentence": "Sinabi ni Senior Police Officer ( SPO ) 1 Roger Villalun sa GMANews . TV , na natagpuan ang mga labi ng mga biktima na may tama ng bala sa katawan sa loob ng kanilang bungalow - type na bahay sa Pleasant Hills Subdivision sa barangay San Manuel .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 9,
+          "end": 10,
+          "text": "Roger Villalun"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 10,
+          "end": 10,
+          "text": "Villalun"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 41,
+          "end": 43,
+          "text": "Pleasant Hills Subdivision"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "201",
+    "sentence": "Ngunit duda ang pamilya ni Evelyn na nagpatiwakal ang OFW dahil may nakita umanong sugat umano sa dibdib nito , pasa sa katawan at pamamaga ng maselang bahagi ng katawan .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 9,
+          "end": 9,
+          "text": "OFW"
+        }
+      }
+    ]
+  },
+  {
+    "id": "203",
+    "sentence": "Si Basilan Governor Jum Akbar , ang pinuno ng local crisis management committee , ngunit itinalaga nito si Sakahalul , upang makipagnegosasyon sa mga bandido.- GMANews . TV",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 24,
+          "end": 24,
+          "text": "bandido.-"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "207",
+    "sentence": "Sinabi ni MILF spokesman Eid Kabalu na malaki ang magiging epekto ng pagbagsak ng negosasyon sa Malaysia sa kabuuan ng usapang pangkapayapaan .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 2,
+          "end": 2,
+          "text": "MILF"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "210",
+    "sentence": "Dahil dito , hiniling ni Rodriguez kay Games and Amusement chairman Eric Buhain na gumawa ng paraan upang ipaalam sa Nevada Sport Commission ang pagtutol nila sa naturang laban .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "ORG",
+          "start": 20,
+          "end": 22,
+          "text": "Nevada Sport Commission"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 20,
+          "end": 22,
+          "text": "Nevada Sport Commission"
+        }
+      }
+    ]
+  },
+  {
+    "id": "211",
+    "sentence": "\" Congress should now concentrate of the economic solutions to save our financial market to collapse . Malaking epekto niya sa bansa tulad noong nangyaring recession noong 1930s sa Amerika kasi halos lahat ng malalaking investment natin nasa US at lahat ng ating mga insurance companies ay nakabase sa US , \" ayon kay Zubiri . - GMANews . TV",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 29,
+          "end": 29,
+          "text": "Amerika"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 38,
+          "end": 38,
+          "text": "US"
+        }
+      }
+    ]
+  },
+  {
+    "id": "215",
+    "sentence": "\" For those who do not believe that the NFA has enough supply of rice , they can witness for themselves that the food agency has adequate stocks when we start bombarding the market with the staple , \" pahayag ni Yap . \" This is the President 's directive . \"",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 9,
+          "end": 9,
+          "text": "NFA"
+        }
+      }
+    ]
+  },
+  {
+    "id": "217",
+    "sentence": "Nais ng Kilusang Mayo Uno ( KMU ) na magbigay din ng tulong si Pacquiao sa mga biktima ng bagyong \" Frank \" mula sa kikitain nila sa pakikipaglaban sa Mexican fighter na si David Diaz .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 2,
+          "end": 4,
+          "text": "Kilusang Mayo Uno"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 5,
+          "end": 5,
+          "text": "("
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 17,
+          "end": 17,
+          "text": "biktima"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 6,
+          "end": 6,
+          "text": "KMU"
+        }
+      }
+    ]
+  },
+  {
+    "id": "218",
+    "sentence": "= P3.9B bawat taon lugi sa remittance ng Pagcor - BIR =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 8,
+          "end": 8,
+          "text": "Pagcor"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 10,
+          "end": 10,
+          "text": "BIR"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "220",
+    "sentence": "Sa ulat ng GMA Flash Report nitong Huwebes , sinabi ni Ivanna Dela Pena , utility economics head ng Meralco , ang pagtaas ng singil ay bunga ng mataas na binabayaran nila sa Wholesale Electricity Spot Market ( WESM ) , National Power Corp . ( Napocor ) at iba pang independent power producers ( IPPs ) .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 38,
+          "end": 38,
+          "text": "WESM"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "225",
+    "sentence": "- Eugene Fetalino Montano , Hasna Fernandez Guiapar , Sherine Lim Mariano , at Rowena Fernandez Ecat ng Lead Miles / Fast Wealth Travel Consultancy ;",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 9,
+          "end": 11,
+          "text": "Sherine Lim Mariano"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 10,
+          "end": 11,
+          "text": "Lim Mariano"
+        }
+      }
+    ]
+  },
+  {
+    "id": "226",
+    "sentence": "= 75 % ng Pinoy naniniwalang mas mahirap ang buhay ngayon - survey =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 4,
+          "end": 4,
+          "text": "Pinoy"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "227",
+    "sentence": "Si Majusa umano ang kumumbinsi kay Biyaw na lumutang at patunayan na walang siyang kinalaman sa pagdukot kina Drilon .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 1,
+          "end": 1,
+          "text": "Majusa"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "231",
+    "sentence": "Kabilang sa mga kapartido ng Kampi ay sina Abra Governor Eustaquio Bersamin at Abra Rep . Cecilia Luna ; Apayao Gov . Elias Bulut Sr . ; Benguet Gov . Nestor Fongwan ; at Kalinga Rep . Agyao . Gayundin sina Baguio City Mayor Reinaldo Bautista ; at namayapang si Mt . Province Rep . Victor Dominguez .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 37,
+          "end": 39,
+          "text": "Agyao . Gayundin"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 5,
+          "end": 5,
+          "text": "Kampi"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 8,
+          "end": 11,
+          "text": "Abra Governor Eustaquio Bersamin"
+        }
+      }
+    ]
+  },
+  {
+    "id": "232",
+    "sentence": "= OFW sa Kuwait nakaligtas sa hatol na kamatayan =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 1,
+          "end": 1,
+          "text": "OFW"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "235",
+    "sentence": "Idinagdag sa ulat na nakabili ang GMA News ng mga tetrapacks ng \" Monmilk \" na gawa ng Mengnui sa mall sa Quezon City at Divisoria district sa Manila .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 25,
+          "end": 26,
+          "text": "Divisoria district"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "237",
+    "sentence": "Si Commander Bravo , ang pinuno ng 102nd Base Command ng Moro Islamic Liberation Front ( MILF ) na itinuturong nagsagawa ng magkakahiwalay na pagsalakay sa mga bayan ng Kolambugan , Maigo at Kauswagan nitong Lunes .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 29,
+          "end": 31,
+          "text": "Kolambugan , Maigo"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 29,
+          "end": 29,
+          "text": "Kolambugan"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 31,
+          "end": 31,
+          "text": "Maigo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "238",
+    "sentence": "\" It 's ignorance on the part of LTO headed by Alberto Suansing to assume that congressmen with number 8 plates are exempted from obeying our traffic rules and regulations , \" pagtatapos ni Nograles . - Fidel Jimenez , GMANews . TV",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 8,
+          "end": 8,
+          "text": "LTO"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "240",
+    "sentence": "= Mga anomalya sa LTO isisiwalat sa House probe - Nograles =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 4,
+          "end": 4,
+          "text": "LTO"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "241",
+    "sentence": "\" Pupunta muna ako sa simbahan . Doon muna ako maghihintay . Magda - dial ako ( ng telepono ) at sasabihin ko , ' Nasaan ang pamilya ko , \" pahayag ni Siao na biglang natawa nang maalala na hindi niya alam kung saan tatawagan ang pamilya .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 5,
+          "end": 5,
+          "text": "simbahan"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "243",
+    "sentence": "Nang tanungin ng GMANews . TV kung sa tingin nito ay may pondo pa ang pamahalaan upang magpauwi ng libu - libong OFWs , tugon ni Regalado , \" Mayroon yan dahil nare - replenish naman ang pondo nyan . Maaaring maglaan ang Pangulo para dyan . Basta kung gugustuhin nila makakaya nila . \"",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 43,
+          "end": 43,
+          "text": "Pangulo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "246",
+    "sentence": "Sinabi ni Devanadera na ang usapang pangkapayapaan sa Mindanao ay isang \" continuing process \" na dapat magpatuloy anuman ang kahinatnan sa SC .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 22,
+          "end": 22,
+          "text": "SC"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "252",
+    "sentence": "Sa panayam , inirekomenda ni PNA national president Leah Primitiva Samaco - Paquiz na magpatupad ng moratorium sa mga kasalukuyang PN programs at magsagawa ng masusing konsultasyon sa mga programa kasama ang mga stakeholders .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 5,
+          "end": 5,
+          "text": "PNA"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "254",
+    "sentence": "Nitong nakaraang taon , inilapit ni Estrada kay Australian Ambassador to the Philippines Tony Hely ang mga problema na kinakaharap ng mga Pinoy workers doon , kabilang na ang pagsasamantala at pagbalewala sa mga kontrata ng mga OFW .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 13,
+          "end": 14,
+          "text": "Tony Hely"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 14,
+          "end": 14,
+          "text": "Hely"
+        }
+      }
+    ]
+  },
+  {
+    "id": "255",
+    "sentence": "Tinuligsa rin ni dating Senador Franklin Drilon ang banta ng Simbahan na hindi bibigyan ng komunsyon at ikakampanya ang mga mambabatas para matalo ang mga magsusulong sa family planning .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 10,
+          "end": 10,
+          "text": "Simbahan"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "257",
+    "sentence": "Nasawi rin si Hilario Badunan , 77 , ng Brgy Porporiket sa bayan ng Sudipen , La Union .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 14,
+          "end": 17,
+          "text": "Sudipen , La Union"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 16,
+          "end": 17,
+          "text": "La Union"
+        }
+      }
+    ]
+  },
+  {
+    "id": "269",
+    "sentence": "Sinabi ni Connie Bragas - Regalado , chairperson ng Migrante International , ang nasabing pahayag ng mataas na opisyal ng DFA ay patunay na walang plano at malasakit ang Pilipinas na protektahan ang karapatan at kapakanan ng mga Filipino sa Malaysia .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 38,
+          "end": 38,
+          "text": "Filipino"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "271",
+    "sentence": "Nitong Huwebes , inulat na sumadsad ang cargo ship ng Sulpicio na Cotabato Princess sa pantalan ng Iloilo na naging dahilan ng pagkasira ng ilang gamit sa ginagawang konstruksyon sa lugar .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 10,
+          "end": 10,
+          "text": "Sulpicio"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "272",
+    "sentence": "Dahil dito , pinaalalahanan ni Tago ang mga Filipino na tumatakas sa kanilang mga amo na mag - isip munang mabuti bago gumawa ng hakbang na posibleng pagsisisihan nila sa huli .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 8,
+          "end": 8,
+          "text": "Filipino"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "274",
+    "sentence": "\" Nawawala sa tunay na trabaho ang Mataas na Kapulungan dahil pinagtuunan ng pansin ang akusasyon na hanggang ngayon ay wala pa rin inilalabas na ebidensya , \" paggiit ni Biazon .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 7,
+          "end": 9,
+          "text": "Mataas na Kapulungan"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "277",
+    "sentence": "Inihayag ni BI Commissioner Marcelino Libanan nitong Huwebes na inalis na sa kanyang posisyon at kasalukuyang iniimbestigahan si Immigration Officer Mindaya Ombawa .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 20,
+          "end": 21,
+          "text": "Mindaya Ombawa"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 21,
+          "end": 21,
+          "text": "Ombawa"
+        }
+      }
+    ]
+  },
+  {
+    "id": "278",
+    "sentence": "Sinabi sa report ni Tina Panganiban - Perez na ibinigay ni Padilla ang P2 milyon nitong talent fee sa Liwanag ng Kapayapaan foundation para makatulong sa pag - aaral ng 53 mahihirap na kabataan .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 19,
+          "end": 22,
+          "text": "Liwanag ng Kapayapaan foundation"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "279",
+    "sentence": "Ang nakalalasong kemikal ay gagamitin sana ng Del Monte Philippines , Inc . sa kanilang plantasyon sa Bukidnon nang maganap ang trahedya noong Hunyo 21 .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 7,
+          "end": 12,
+          "text": "Del Monte Philippines , Inc ."
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 7,
+          "end": 9,
+          "text": "Del Monte Philippines"
+        }
+      }
+    ]
+  },
+  {
+    "id": "280",
+    "sentence": "\" For the poor the greener pasture is certainly always on the other side of the fence , \" pahayag ni Quevedo sa kanyang talumpati sa pagtanggap sa mga delegado ng International Catholic Migration Commission and FABC consultation on migration sa Makati City nitong Huwebes .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 31,
+          "end": 34,
+          "text": "International Catholic Migration Commission"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 31,
+          "end": 39,
+          "text": "International Catholic Migration Commission and FABC consultation on migration"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 36,
+          "end": 36,
+          "text": "FABC"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "281",
+    "sentence": "= Mga solon bigong makapasok sa kampo ng militar =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 2,
+          "end": 2,
+          "text": "solon"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "282",
+    "sentence": "\" Patuloy ko siyang hinahanap , \" ayon kay Gng Erlinda Cadapan sa panayam ng GMANews . TV . \" Walang pinaabot sa akin kung anong nangyayari , complete denial ng suspected perpetrators . \"",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 9,
+          "end": 11,
+          "text": "Gng Erlinda Cadapan"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 10,
+          "end": 11,
+          "text": "Erlinda Cadapan"
+        }
+      }
+    ]
+  },
+  {
+    "id": "285",
+    "sentence": "Sinabi ni Drilon na atubili si De Venecia na tumestigo sa ZTE deal dahil sa banta umano ng Malacanang na idadawit ang dating Speaker sa Northrail project na siya ang nagsulong .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 11,
+          "end": 11,
+          "text": "ZTE"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "289",
+    "sentence": "Dahil sa kautusan , inamyendahan at pinalitan ang dating EO na lumikha ng task force laban sa illegal recruitment na pinamahalaan ng Commission of Filipino Overseas ( CFO ) .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "ORG",
+          "start": 27,
+          "end": 27,
+          "text": "CFO"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 27,
+          "end": 27,
+          "text": "CFO"
+        }
+      }
+    ]
+  },
+  {
+    "id": "291",
+    "sentence": "Bukod sa mga kalihim , inaprubahan din ng CA na pinamumunuan ni Senate President Manny Villar ang pagtatalaga kay Armed Forces Chief of Staff Gen . Alexander Yano , dalawang constitutional officials , walong ambassadors , 47 diplomats at 39 na iba pang opisyal ng militar .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 8,
+          "end": 8,
+          "text": "CA"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "292",
+    "sentence": "Nitong Huwebes ng gabi , pinalaya na ang assistant cameraman na si Angelo Valderama sa Brgy . Sinumaan sa bayan ng Talipao .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 15,
+          "end": 17,
+          "text": "Brgy . Sinumaan"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "294",
+    "sentence": "Iniimbestigahan na rin ang koneksyon ni Amiril sa ASG kung saan ang kita umano sa droga ay ginagamit sa operasyon ng mga bandido . - GMANews . TV",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 22,
+          "end": 22,
+          "text": "bandido"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "298",
+    "sentence": "Nilinaw din ni Ermita na hindi inuobliga ng pamahalaan ang pamunuan ng MILF na isuko ang dalawa nitong kumander na sina Ameril Umbra Kato at Abdullah Makapaar , alias \" Commander Bravo \" -- bilang kondisyon para ituloy ang negosasyon .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 31,
+          "end": 31,
+          "text": "Bravo"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 31,
+          "end": 33,
+          "text": "Bravo \" --"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 12,
+          "end": 12,
+          "text": "MILF"
+        }
+      }
+    ]
+  },
+  {
+    "id": "301",
+    "sentence": "Nakaantabay rin umano sa lalawigan si National Food Authority administrator Jessup Navarro , idinagdag ni Remonde . \" How could he say that ? Yan si Rolex talaga sana ... in time of disaster like this isantabi niya ang malisya , \" ayon sa kalitim . - GMANews . TV",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 15,
+          "end": 15,
+          "text": "Remonde"
+        }
+      }
+    ]
+  },
+  {
+    "id": "303",
+    "sentence": "Ayon kay Victor Fernandez , presidente ng Philippine Association of Service Exporters , Inc . ( PASEI ) , mahalagang malaman ng mga migranteng manggagawa na hindi patas ang nilalaman ng unified contract na nais ipatupad ng Sanarcom .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 37,
+          "end": 37,
+          "text": "Sanarcom"
+        }
+      }
+    ]
+  },
+  {
+    "id": "307",
+    "sentence": "Ayon sa kongresista makikinabang ang bansa sa gagawing business trip ng Pangulo dahil layunin sa pagtitipon na hanapan ng solusyon ang usapin tungkol sa pandaigdigang kahirapan , sitwasyon ng kagutuman at pag - abot sa Millennium Development Goals ( MDG ) .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 11,
+          "end": 11,
+          "text": "Pangulo"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 39,
+          "end": 39,
+          "text": "MDG"
+        }
+      }
+    ]
+  },
+  {
+    "id": "310",
+    "sentence": "Sinabi ni Escudero na isinasaad sa committee report na kanyang isinumite sa Department of Finance na hindi maaaring saklawin ang kalahating taon ng taxable year na ipinupunto sa desisyon ng korte sa Umali vs Estanislao at Ingall vs Trinidad .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "PER",
+          "start": 34,
+          "end": 34,
+          "text": "Estanislao"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 34,
+          "end": 34,
+          "text": "Estanislao"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 36,
+          "end": 36,
+          "text": "Ingall"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 38,
+          "end": 38,
+          "text": "Trinidad"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "311",
+    "sentence": "\" If the said amount would not be programmed , it would be like giving GMA a P100 million blank check , \" ayon sa senador .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 15,
+          "end": 15,
+          "text": "GMA"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 25,
+          "end": 25,
+          "text": "senador"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "315",
+    "sentence": "\" It is unfortunate that these things happened , Perpetrated by a group coming from MILF who is talking peace . This is no longer in pursuit of rebellion , not a political crime but an ordinary crime , \" sinabi niya sa isang text message .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 15,
+          "end": 15,
+          "text": "MILF"
+        }
+      }
+    ]
+  },
+  {
+    "id": "322",
+    "sentence": "\" We at the Senate are adamant in exploring more ways to improve the lives of our citizens . We will continue to respond to the challenge through a proactive and relevant legislative agenda , \" ayon kay Pangilinan",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 4,
+          "end": 4,
+          "text": "Senate"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "324",
+    "sentence": "\" Nagkasundo ang dalawang sangay ng gobyerno , ang Senado at Hudikatura hindi nararapat na ituloy ang kasunduan na hindi malinaw ang kahihinatnan sa usaping pangkapayapaan , \" ayon kay Sen . Benigno Simeon Aquino III .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 9,
+          "end": 9,
+          "text": "Senado"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 11,
+          "end": 11,
+          "text": "Hudikatura"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "325",
+    "sentence": "Bagaman at wala pang divorce law sa bansa , lumabas naman na tumataas ang bilang ng mag - asawang gustong maghiwalay matapos tumalon sa 7,753 ang annulment cases na naitala ng Office of the Solicitor General noong 2007 . Mas mataas sa 7,138 na kasong inihain noong 2006 . - GMANews . TV",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 31,
+          "end": 35,
+          "text": "Office of the Solicitor General"
+        }
+      }
+    ]
+  },
+  {
+    "id": "329",
+    "sentence": "Mariing naman itinanggi nina Mata at Romillo ang akusasyon ni Lim tungkol sa naging pahayag nila sa imbestigasyon ng mga kongresista .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 20,
+          "end": 20,
+          "text": "kongresista"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "331",
+    "sentence": "= Mas maraming Pinoy duda sa katotohanan ng laman ng SONA - survey =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 3,
+          "end": 3,
+          "text": "Pinoy"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "332",
+    "sentence": "\" They were supposed to go to a resort and they will stay there overnight but then that was the result , \" ayon sa isang pastor .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 26,
+          "end": 26,
+          "text": "pastor"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "336",
+    "sentence": "\" Kailangan malaman natin yan hindi para mag - create ng panic kundi mapaghandaan ng Kongreso kung saka - sakali mangangailangan ng capital infusion ang mga GFIs na mga ito pagdating ng panahon dahil sa failed investment . Isa ito sa mga bagay na itatanong namin sa Department of Finance kaugnay ng budget , \" paliwanag ni Escudero .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 15,
+          "end": 15,
+          "text": "Kongreso"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 26,
+          "end": 26,
+          "text": "GFIs"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "337",
+    "sentence": "Sa pagbabakasyon ni Chairman Sabio , pansamantalang papalit sa kanyang pwesto sa PCGG si Commissioner Narciso Nario .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 15,
+          "end": 16,
+          "text": "Narciso Nario"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 16,
+          "end": 16,
+          "text": "Nario"
+        }
+      }
+    ]
+  },
+  {
+    "id": "338",
+    "sentence": "Sa halip , nakatuon umano ang SONA sa mga nagawa ng pamahalaan partikular sa National Social Welfare Program .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 14,
+          "end": 17,
+          "text": "National Social Welfare Program"
+        }
+      }
+    ]
+  },
+  {
+    "id": "348",
+    "sentence": "Sinabi sa ulat na nakipagkita sina Aspiras at Diamante sa mag - amang Isnaji sa Philippine National Police Custodial nitong Biyernes ng umaga kung saan sila kasalukuyang nakadetine .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 6,
+          "end": 6,
+          "text": "Aspiras"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "349",
+    "sentence": "Sa Sulu ay idineklarang panalo sa 1st district sina Nivocadnezar Talib Tulawie ; Rizal Ansong Tingkahan Jr at Nahil Maldisa Hadjail ( 5,4871 ) . Sa 2nd district ay sina Benshar Sali Estino ; Naushurper Tulawie Daud ; at Abdel Angkula Anni .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "PER",
+          "start": 18,
+          "end": 20,
+          "text": "Nahil Maldisa Hadjail"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 18,
+          "end": 20,
+          "text": "Nahil Maldisa Hadjail"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 13,
+          "end": 16,
+          "text": "Rizal Ansong Tingkahan Jr"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 34,
+          "end": 36,
+          "text": "Naushurper Tulawie Daud"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "351",
+    "sentence": "Kabilang umano sa medical team ang pitong duktor ( kasama ang pathologists at pediatricians ) tatlong nurse , at apat na medical aids . Kasama sa team ang apat na AFP reservist na makakasama naman ng tatlong reservists ng Philippine National Police mula sa Southern Luzon .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 37,
+          "end": 37,
+          "text": "reservists"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "352",
+    "sentence": "Sinaksihan ni Gng Arroyo nitong Biyernes ang pirmahan ng multi - million dollar deal ng Chinese firm Jiangxi Rare Earth and Rare Metals Tungsten Group at Filipino firms Nihao Mineral Resources Int'l and Geograce Philippines para sa pagmimina ng nickel sa lalawigan ng Zambales .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 17,
+          "end": 24,
+          "text": "Jiangxi Rare Earth and Rare Metals Tungsten Group"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 15,
+          "end": 24,
+          "text": "Chinese firm Jiangxi Rare Earth and Rare Metals Tungsten Group"
+        }
+      },
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 28,
+          "end": 31,
+          "text": "Nihao Mineral Resources Int'l"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 28,
+          "end": 34,
+          "text": "Nihao Mineral Resources Int'l and Geograce Philippines"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 33,
+          "end": 34,
+          "text": "Geograce Philippines"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "355",
+    "sentence": "Ayon kay Rodolfo Garcia , government chief negotiator , nangangamba sa kanilang seguridad ang tropa ng MILF na nasa brgy . Tapodoc sa bayan ng Aleosan matapos ang putukan ng baril noong Biyernes ng gabi .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "LOC",
+          "start": 21,
+          "end": 21,
+          "text": "Tapodoc"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 21,
+          "end": 21,
+          "text": "Tapodoc"
+        }
+      }
+    ]
+  },
+  {
+    "id": "358",
+    "sentence": "= 9 patay , 22 sugatan sa labanan ng militar at MILF sa NCotabato =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 9,
+          "end": 9,
+          "text": "militar"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "363",
+    "sentence": "Dahil dito , 17 sa 26 na barangay ng Hagonoy ang palaging lubog dahil sa high tide , kaya't sinimulan na ni Cruz ang Oplan Tawid Kalakhan kung saan ay apat na dump truck ng munisipyo ang ginagamit sa paghahatid sa mga tao dahil sa lalim ng tubig sa mga kalsada .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 24,
+          "end": 26,
+          "text": "Oplan Tawid Kalakhan"
+        }
+      }
+    ]
+  },
+  {
+    "id": "366",
+    "sentence": "\" Ideally before we start the interpellations and debates on the respective proposed budgets of the various departments and agencies , we must , perforce , call back the members of the DBCC ( Development Budget Coordination Committee ) together with the BSP ( Bangko Sentral ng Pilipinas ) Governor to brief us candidly and extensively on the immediate impact and the medium as well as long - term implications to the Philippine economy of the Wall Street financial market fiasco , in conjunction with our debates on the general principles and provisions , \" ayon kay Lagman .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 42,
+          "end": 42,
+          "text": "BSP"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "372",
+    "sentence": "= Dating Basilan solon lusot sa Batasan bombing =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 3,
+          "end": 3,
+          "text": "solon"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 6,
+          "end": 6,
+          "text": "Batasan"
+        }
+      }
+    ]
+  },
+  {
+    "id": "374",
+    "sentence": "Idinepensa naman ni Sen . Richard Gordon ang \" substantive justice \" at iginiit na hindi kasalanan ni Abadilla kung nahuli ang nominasyon sa kanya ng Malacanang .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 26,
+          "end": 26,
+          "text": "Malacanang"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "375",
+    "sentence": "\" However , ABS CBN will abide by its policy not to pay ransom because this would embolden kidnap for ransom groups to abduct other journalists , putting more lives at risk , \" idinagdag nito .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 3,
+          "end": 4,
+          "text": "ABS CBN"
+        }
+      }
+    ]
+  },
+  {
+    "id": "377",
+    "sentence": "= Arroyo ililipat si Neri sa SSS - report =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 6,
+          "end": 6,
+          "text": "SSS"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "378",
+    "sentence": "Sasali sa festival ang dalawa sa natitirang founding members ng asosasyon ng Pinoy chef na si Roger Cabacang at Manny Zafra .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 16,
+          "end": 17,
+          "text": "Roger Cabacang"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 17,
+          "end": 17,
+          "text": "Cabacang"
+        }
+      }
+    ]
+  },
+  {
+    "id": "380",
+    "sentence": "Bukod kay Jimenez , nasa listahan din ng state witnesses sina Wayne Patrick Walsh , deputy principal government counsel ng Hong Kong - Department of Justice ; Wendy Lee Wing Tak , manager ng Coutts Bank 's Regulatory Risk ; Vladimir Stemberger , vice president and legal counsel ng EFG Private Bank . - GMANews . TV",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 11,
+          "end": 13,
+          "text": "Wayne Patrick Walsh"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 40,
+          "end": 41,
+          "text": "Vladimir Stemberger"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 49,
+          "end": 51,
+          "text": "EFG Private Bank"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 2,
+          "end": 2,
+          "text": "Jimenez"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 20,
+          "end": 21,
+          "text": "Hong Kong"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 34,
+          "end": 38,
+          "text": "Coutts Bank 's Regulatory Risk"
+        }
+      }
+    ]
+  },
+  {
+    "id": "381",
+    "sentence": "Ang SONA ang taunang talumpati ng Pangulo na ginagawa sa joint session of Congress sa Batasang Pambansa sa Quezon City .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 6,
+          "end": 6,
+          "text": "Pangulo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "383",
+    "sentence": "\" Ito ay kinukwestiyon namin . Habang ang ibang members ng GSIS ay naghihirap , yung iba nag - reretire na walang nakukuha ay ganun - ganun na lang ang pagbibigay ni Garcia sa Malacanang , \" pahayag ni Velasco .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 11,
+          "end": 11,
+          "text": "GSIS"
+        }
+      }
+    ]
+  },
+  {
+    "id": "384",
+    "sentence": "\" As per directive ni Admiral Tamayo , relieve muna ang ating station commander sa Manila , si Cmdr . Balagas habang ginagawa ang investigation ng Board of Marine Inquiry , \" ayon kay Balilo sa panayam ng dzRH radio .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 20,
+          "end": 20,
+          "text": "Balagas"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 26,
+          "end": 29,
+          "text": "Board of Marine Inquiry"
+        }
+      }
+    ]
+  },
+  {
+    "id": "388",
+    "sentence": "= Teehankee umalis na sa NBP ; Dapat bigyan daw ng pagkakataon =",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "ORG",
+          "start": 5,
+          "end": 5,
+          "text": "NBP"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 5,
+          "end": 5,
+          "text": "NBP"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 1,
+          "end": 1,
+          "text": "Teehankee"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "389",
+    "sentence": "\" Most of the sectors with employment losses were also the sectors where production output in the first quarter of 2008 also slowed down , based on the National Income Accounts . Further employment losses in these sectors should be averted in addition to concerted and aggressive efforts to generate employment , \" pahayag ni Songco .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 28,
+          "end": 30,
+          "text": "National Income Accounts"
+        }
+      }
+    ]
+  },
+  {
+    "id": "390",
+    "sentence": "MANILA - Kinondena ng ilang kongresistang Muslim ang madugong pag - atake ng mga pinapaniwalang miyembro ng Moro Islamic Liberation Front sa mga sibilyan sa ilang bahagi ng Mindanao nitong Lunes .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 6,
+          "end": 6,
+          "text": "Muslim"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "391",
+    "sentence": "Nais umano ni De Venecia na bumuo ng bagong koalisyon ng mga partido kung saan isasama nya ang mga loyalista ng Lakas . Target nito na makipag - alyansa sa Nacionalista Party ( NP ) ni Senate President Manuel \" Manny \" Villar ; Nationalist People 's Coalition ( NPC ) ni business tycoon Eduardo \" Danding \" Cojuangco , at iba pang partido na nais sumama sa alyansa .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 21,
+          "end": 21,
+          "text": "Lakas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "395",
+    "sentence": "\" Hanggat maaari iwasan nyo muna ( bumili ) hanggang magkaroon tayo ng advisory sa BFAD na these China - made products are safe , \" ayon sa kalihim .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 18,
+          "end": 18,
+          "text": "China"
+        }
+      }
+    ]
+  },
+  {
+    "id": "396",
+    "sentence": "Sa panayam sa telepono , sinabi ni Sen . Alan Peter Cayetano , pinuno ng Senate Blue Ribbon Committee na nangunguna sa imbestigasyon sa ZTE - NBN deal , hindi nila maaaring padalhan ng imbitasyon o subpoena si De Venecia dahil sa \" inter - parliamentary \" courtesy sa mga kasapi ng Kongreso .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 52,
+          "end": 52,
+          "text": "Kongreso"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "397",
+    "sentence": "Nitong Lunes , sinaksiha ni Zubiri ang paglalagda ni Pangulong Arroyo sa naturang batas na ginanap sa Sitio Dapi , Barangay San Jose , Luisiana , Laguna kasama si Vice President Noli de Castro .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 17,
+          "end": 26,
+          "text": "Sitio Dapi , Barangay San Jose , Luisiana , Laguna"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 20,
+          "end": 26,
+          "text": "Barangay San Jose , Luisiana , Laguna"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 17,
+          "end": 18,
+          "text": "Sitio Dapi"
+        }
+      }
+    ]
+  },
+  {
+    "id": "399",
+    "sentence": "Upang makahikayat ng marami pang turistang Hapon , inimbitahan ng DOT ang mga hotels , resorts , tour operators , transport services , at iba pang local stakeholders na dumalo sa Japan Association for Travel Agents ( JATA ) World Travel Fair sad Setyembre .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 6,
+          "end": 6,
+          "text": "Hapon"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 31,
+          "end": 32,
+          "text": "Japan Association"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 37,
+          "end": 37,
+          "text": "JATA"
+        }
+      }
+    ]
+  },
+  {
+    "id": "402",
+    "sentence": "= Drayber na nagte - text habang nagmamaneho nais parusahan =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 1,
+          "end": 1,
+          "text": "Drayber"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "403",
+    "sentence": "Napag - alaman na ang labi ni Adelina Palma - Bermejo , kapatid ng ina ni Santiago na si Dimpna Palma , ay natagpuang patay at may saksak sa likod nitong Huwebes ng tanghali sa kanyang bahay sa Road 1 , Kahirup Village sa Jaro , Iloilo City .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 38,
+          "end": 42,
+          "text": "Road 1 , Kahirup Village"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 41,
+          "end": 42,
+          "text": "Kahirup Village"
+        }
+      },
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 44,
+          "end": 47,
+          "text": "Jaro , Iloilo City"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 46,
+          "end": 47,
+          "text": "Iloilo City"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 44,
+          "end": 44,
+          "text": "Jaro"
+        }
+      }
+    ]
+  },
+  {
+    "id": "410",
+    "sentence": "\" We aborted the retrieval operations ... because of the pesticide inside the ship , \" pahayag ng pangalawang pangulo .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 18,
+          "end": 19,
+          "text": "pangalawang pangulo"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "413",
+    "sentence": "Nitong Miyerkules , nahuli ng mga tauhan ng National Bureau of Investigation ( NBI ) ang 17 undocumented workers , karamihan ay minor - de - edad , na pasakay sana sa Cebu Pacific Airlines patungong Hong Kong bago dumiretso sa Middle East .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "ORG",
+          "start": 32,
+          "end": 34,
+          "text": "Cebu Pacific Airlines"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 32,
+          "end": 34,
+          "text": "Cebu Pacific Airlines"
+        }
+      }
+    ]
+  },
+  {
+    "id": "415",
+    "sentence": "Ilan sa pangunahing adhikain ng PNP Integrated Transformation Program ay pagpapasigla sa imahen ng ahensiya sa pamamagitan ng public information at advocacy kabilang ang paglilinis sa pananaw ng taumbayan hinggil sa pulis .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 5,
+          "end": 8,
+          "text": "PNP Integrated Transformation Program"
+        }
+      }
+    ]
+  },
+  {
+    "id": "419",
+    "sentence": "MANILA - Malabong galawin ng House ethics committee ang kaso ng dalawang kongresista ng Oriental Mindoro na hinatulang nagkasala ng Sandiganbayan sa kasong katiwalian .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 5,
+          "end": 7,
+          "text": "House ethics committee"
+        }
+      }
+    ]
+  },
+  {
+    "id": "425",
+    "sentence": "Ayon kay Customs Commissioner Napoleon Morales may sinusunod na patakaran ang BOC sa pagsusuri ng mga produktong dumarating sa bansa at hindi sila basta - basta makakapagdeklara ng ban ng walang legal na batayan .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 11,
+          "end": 11,
+          "text": "BOC"
+        }
+      }
+    ]
+  },
+  {
+    "id": "427",
+    "sentence": "Kasabay nito , iminungkahi ng mga militanteng mambabatas na isumbong ng pamahalaan sa United Nations ( UN ) , Organization of Islamic Conference ( OIC ) at sa Malaysia ang ginawang pagsalakay ng MILF sa mga sibilyan .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 13,
+          "end": 14,
+          "text": "United Nations"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 16,
+          "end": 16,
+          "text": "UN"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "431",
+    "sentence": "MANILA - Pwedeng ilagay sa Guiness Book of World Record ang $ 503 milyong Northrail project mula Caloocan hanggang Bulacan bilang pinakamahal na riles ng tren sa buong mundo , ayon sa isang dating senador .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 5,
+          "end": 9,
+          "text": "Guiness Book of World Record"
+        }
+      }
+    ]
+  },
+  {
+    "id": "432",
+    "sentence": "= PNP aalalay sa unang araw ng eskwela sa Martes =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 1,
+          "end": 1,
+          "text": "PNP"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "436",
+    "sentence": "Ayon kay Bantolo nakatanggap sila ng impormasyon mula sa Regional Intelligence Division ( RID ) ng National Capital Region Police Office ( NCRPO ) na isang robbery - holdap gang ang magkikita sa parking area ng Waltermart sa Bgy . Banga 1st sa bayang ito nitong Biyernes ng tanghali .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 38,
+          "end": 41,
+          "text": "Bgy . Banga 1st"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 16,
+          "end": 22,
+          "text": "National Capital Region Police Office ( NCRPO"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 36,
+          "end": 36,
+          "text": "Waltermart"
+        }
+      }
+    ]
+  },
+  {
+    "id": "437",
+    "sentence": "Ipinaliwanag ni Senior Superintendent Joel Coronel , chief investigator sa kaso , isinama na nila sa reklamo si Biao batay sa testimonya nina Drilon at Mindanao - based professor Octavio Dinampo , na kasamang dinukot ng mamamahayag .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 25,
+          "end": 25,
+          "text": "Mindanao"
+        }
+      }
+    ]
+  },
+  {
+    "id": "443",
+    "sentence": "= Party stand hinirit sa 3 kontrobersyal na panukala sa Kamara =",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 10,
+          "end": 10,
+          "text": "Kamara"
+        }
+      }
+    ]
+  },
+  {
+    "id": "444",
+    "sentence": "MANILA - Magsasagawa ng pagdinig ang dalawang komite sa Kamara de Representantes upang alamin ang posibleng maging epekto sa ekonomya ng Pilipinas ng nagaganap na pagkalusaw ng kalakalan sa Amerika .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 21,
+          "end": 21,
+          "text": "Pilipinas"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "445",
+    "sentence": "Sa kabila nito , hindi pa rin lubos na masaya ang militanteng grupo ng Pinagkaisang Samahan ng Tsuper at Opereytor Nationwide ( Piston ) sa P2 per liter na roll back ng UniOil .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "ORG",
+          "start": 19,
+          "end": 20,
+          "text": "Opereytor Nationwide"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 19,
+          "end": 20,
+          "text": "Opereytor Nationwide"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 14,
+          "end": 17,
+          "text": "Pinagkaisang Samahan ng Tsuper"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "451",
+    "sentence": "\" Already , the presence of US Ambassador Kenney in Kuala Lumpur to witness the signing of the aborted controversial MOA has raised eyebrows in light of the US - Philippines Visiting Forces Agreement which has been dubbed as the Overstaying Forces Agreement because of the continuous stay of US Forces in ARMM border provinces . \" First the Americans , then the British ? The President would be better off avoiding Western participation on indigenously Asiatic affairs , \" pagpuna ni Arroyo . - GMANews . TV",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 8,
+          "end": 8,
+          "text": "Kenney"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "462",
+    "sentence": "= NSC chief tinuligsa kaugnay sa pagsalakay ng MILF sa Mindanao =",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 1,
+          "end": 1,
+          "text": "NSC"
+        }
+      }
+    ]
+  },
+  {
+    "id": "467",
+    "sentence": "Nais ng Sulpicio , may - ari ng \" Princess , \" na magpalabas ng temporary restraining order Manila regional trial court at pigilin ang BMI sa pagsisiyasat sa pagtaob ng barko sa Sibuyan , Romblon .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 18,
+          "end": 18,
+          "text": "Manila"
+        }
+      }
+    ]
+  },
+  {
+    "id": "470",
+    "sentence": "Sa panayam ng GMANews . TV nitong Sabado , sinabi Connie Bragas - Regalado , chairperson ng Migrante International , halos lahat ng may 6,000 stranded na Pinoy sa hangganan ng Oman - UAE at Iran - UAE , ay naghihintay na makapag - renew ng kanilang visa upang makapasok muli sa teritoryo ng UAE .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 31,
+          "end": 31,
+          "text": "Oman"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "476",
+    "sentence": "MANILA - Pinaalalahanan ng pinuno Philippine National Police ( PNP ) nitong Lunes and kanyang mga tauhan na paigtingin ang pagbabantay sa pagbubukas ng klase sa Martes .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 5,
+          "end": 10,
+          "text": "Philippine National Police ( PNP )"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 5,
+          "end": 7,
+          "text": "Philippine National Police"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 9,
+          "end": 9,
+          "text": "PNP"
+        }
+      }
+    ]
+  },
+  {
+    "id": "478",
+    "sentence": "Sinabi ni Camarines Sur Rep . Luis Villafuerte sa panayam ng GMANews . TV sa telepono , na tutol siyang galawin ang Konstitusyon upang isulong ang kasunduan sa Moro Islamic Liberation Front na magiging daan sa pagtatatag ng pederalismo .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 2,
+          "end": 3,
+          "text": "Camarines Sur"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "479",
+    "sentence": "Sa ulat ng dzBB radio nitong Sabado , sinabing lumagda ng kasunduan sina Villar at mga opisyal ng Migrante upang magtulungan sa pagsuporta sa mga OFWs .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 25,
+          "end": 25,
+          "text": "OFWs"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "483",
+    "sentence": "Nakasaad na sa P230 bilyon ng infrastructure funds , P147.5 bilyon ang gagamitin ng pambansang pamahalaan , habang P32.1 bilyon naman ang mapupunta sa government - owned and controlled corporations ( GOCC 's ) at P50 bilyon sa local government units ( LGU 's ) .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 31,
+          "end": 31,
+          "text": "GOCC"
+        }
+      }
+    ]
+  },
+  {
+    "id": "486",
+    "sentence": "Mula noong Linggo ay hindi na umano nakita ang biktima hanggang sa makita ang mga labi nito na nakasako at lumulutang sa ilog sakop ng Sitio Bagbag sa Calumpit .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 25,
+          "end": 26,
+          "text": "Sitio Bagbag"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "492",
+    "sentence": "Subalit sa opisyal na pahayag ng Mengnui na lumabas sa the Associated Press , ipinaliwanag nito na tatlong batches lamang ng kanilang gatas na ginawa noong Enero ang kanilang binabawi sa merkado .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 11,
+          "end": 12,
+          "text": "Associated Press"
+        }
+      }
+    ]
+  },
+  {
+    "id": "497",
+    "sentence": "Ayon sa ulat ng dzBB radio , pinabalik na umano ni Libanan sa \" mother unit \" sa Philippine National Police ( PNP ) Police Security Protection Office , ang security aide na nagngangalang si PO2 Gabor .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 18,
+          "end": 27,
+          "text": "Philippine National Police ( PNP ) Police Security Protection Office"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 22,
+          "end": 27,
+          "text": "PNP ) Police Security Protection Office"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 18,
+          "end": 20,
+          "text": "Philippine National Police"
+        }
+      }
+    ]
+  },
+  {
+    "id": "499",
+    "sentence": "Ang kaso laban kay Perez ay batay sa reklamo na inihain ni Jimenez sa Office of the Ombudsman kaugnay sa umano'y pangingikil sa kanya ng dating kalihim ng DOJ na nagkakahalaga ng $ 2 milyon noong 2001 .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 14,
+          "end": 17,
+          "text": "Office of the Ombudsman"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 28,
+          "end": 28,
+          "text": "DOJ"
+        }
+      }
+    ]
+  },
+  {
+    "id": "501",
+    "sentence": "Samantala , nadismaya naman si Sen . Ping Lacson nang hindi matuloy ang kanyang privilege speech tungkol sa proyekto matapos kanselahin ang sesyon sa Senado dahil sa masamang lagay ng panahon .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 24,
+          "end": 24,
+          "text": "Senado"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "505",
+    "sentence": "\" Once is happenstance , but twice is no longer coincidence . Some people , not necessarily the complainants , are clearly sending a message . But if they believe Macasaet or this newspaper can be cowed by this arrogant display of power , they have another think coming , \" nakasaad sa editoryal .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 30,
+          "end": 30,
+          "text": "Macasaet"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "511",
+    "sentence": "= Sen Madrigal nabigong pigilin ang deliberasyon ng CA =",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 1,
+          "end": 2,
+          "text": "Sen Madrigal"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 2,
+          "end": 2,
+          "text": "Madrigal"
+        }
+      }
+    ]
+  },
+  {
+    "id": "513",
+    "sentence": "Ayon kay Atty Melvin Matibag , inihain ng kanilang grupo ang kaso noong Abril 2007 dahil wala na umanong karapatan ang PNCC na maningil ng toll fees sa Slex dahil napaso na ang prangkisa nito .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 3,
+          "end": 4,
+          "text": "Melvin Matibag"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 28,
+          "end": 28,
+          "text": "Slex"
+        }
+      }
+    ]
+  },
+  {
+    "id": "519",
+    "sentence": "\" Although we respect that appointing officials in the government is President 's prerogative , we hope our endorsement can guide her to make the right choice , \" ayon kay Gan .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 11,
+          "end": 12,
+          "text": "President 's"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "524",
+    "sentence": "Inulan ng kritisismo ang Road Board dahil sa alegasyon na hindi pantay ang alokasyon ng pondo sa mga distrito ng bawat kongresista . Ang pondo ng Road Board ay mula sa nakokolektang road users ' tax o Motor Vehicles Users Charge .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 37,
+          "end": 40,
+          "text": "Motor Vehicles Users Charge"
+        }
+      }
+    ]
+  },
+  {
+    "id": "528",
+    "sentence": "Hiniling kahapon ni Roxas kay Senate Finance Committee Chairman Senador Juan Ponce Enrile na ipatawag muli ng komite ang Development Budget and Coordination Committee ng Malacanang upang kwestyunin sa mga nagawa nito sa panukalang 2009 General Appropriations Act .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 19,
+          "end": 23,
+          "text": "Development Budget and Coordination Committee"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 19,
+          "end": 25,
+          "text": "Development Budget and Coordination Committee ng Malacanang"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 25,
+          "end": 25,
+          "text": "Malacanang"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "529",
+    "sentence": "Kabilang sa mga awtor ng panukala ay sina Lanao del Sur Representatives Faysah Dumarpa and Pangalian Balindong , Maguindanao Rep . Simeon Datumanong , Sulu Rep . Munir Arbison , at Rep . Mujiv Hataman ng party - list Anak Mindanao .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 12,
+          "end": 13,
+          "text": "Faysah Dumarpa"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 11,
+          "end": 16,
+          "text": "Representatives Faysah Dumarpa and Pangalian Balindong"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 15,
+          "end": 16,
+          "text": "Pangalian Balindong"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 8,
+          "end": 10,
+          "text": "Lanao del Sur"
+        }
+      }
+    ]
+  },
+  {
+    "id": "532",
+    "sentence": "Sa ulat ng Cotabato City - based Regional Disaster Coordinating Council ( RDCC ) , naapektuhan ng mga flashflood ang bayan ng Talayan , Shariff Aguak , Ampatuan , at mga mababang lugar sa Maguindanao at Isulan , Esperanza at Tacurong City sa Sultan Kudarat .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 3,
+          "end": 10,
+          "text": "Cotabato City - based Regional Disaster Coordinating Council"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 7,
+          "end": 10,
+          "text": "Regional Disaster Coordinating Council"
+        }
+      },
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 24,
+          "end": 25,
+          "text": "Shariff Aguak"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 24,
+          "end": 27,
+          "text": "Shariff Aguak , Ampatuan"
+        }
+      },
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 36,
+          "end": 36,
+          "text": "Isulan"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 36,
+          "end": 38,
+          "text": "Isulan , Esperanza"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 27,
+          "end": 27,
+          "text": "Ampatuan"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 38,
+          "end": 38,
+          "text": "Esperanza"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 3,
+          "end": 4,
+          "text": "Cotabato City"
+        }
+      }
+    ]
+  },
+  {
+    "id": "533",
+    "sentence": "Mula noon ay inasikaso nito ang planong dahil sa Saudi ang CDC Management upang magkaroon ng pagkakataon ang mga migranteng Pinoy na makapagpundar ng sariling bahay sa Pilipinas kahit hindi kalakihan ang kanilang kita .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "PER",
+          "start": 9,
+          "end": 9,
+          "text": "Saudi"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 9,
+          "end": 9,
+          "text": "Saudi"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 20,
+          "end": 20,
+          "text": "Pinoy"
+        }
+      }
+    ]
+  },
+  {
+    "id": "540",
+    "sentence": "= Petisyon vs Jpepa ibinasura ng Korte Suprema =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 6,
+          "end": 7,
+          "text": "Korte Suprema"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "542",
+    "sentence": "\" The government and MILF should stop using Mindanao villages , whether chiefly Christian or Muslim , as pawns to be playfully bargained away , \" anang kongresista .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 2,
+          "end": 2,
+          "text": "government"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "543",
+    "sentence": "\" They have to show that there was indeed conflict of interest , \" ayon sa senador . \" If they will insist that , even senator Madrigal would be accused with conflict of interest as Madrigal properties can also be found near the project . \"",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 36,
+          "end": 37,
+          "text": "Madrigal properties"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "544",
+    "sentence": "Kasabay nito , sinabi ni Andaya na maglalaan ang pamahalaan ang P3.23 bilyong pondo para sa isinusulong na automated election ng Commission on Elections ( Comelec ) sa 2010 .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 5,
+          "end": 5,
+          "text": "Andaya"
+        }
+      }
+    ]
+  },
+  {
+    "id": "546",
+    "sentence": "MANILA - Kinumpirma ni Indanan Mayor Alvarez Isnaji nitong Lunes na humihingi ang Abu Sayyaf group ng P15-milyong ransom upang pakawalan ang mga bihag nito sa Sulu kabilang na si Cecilia Victoria \" Ces \" Orena - Drilon .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 13,
+          "end": 15,
+          "text": "Abu Sayyaf group"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 13,
+          "end": 14,
+          "text": "Abu Sayyaf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "555",
+    "sentence": "Una rito , inakusahan ni Madrigal si Villar ng kahinaan ng liderato matapos hindi aksyunan ang kanyang kagustuhan na balasahin ang komposisyon ng CA .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 23,
+          "end": 23,
+          "text": "CA"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "557",
+    "sentence": "Alam nyo ba na isang simbahan sa Baler , Aurora ang ginawang kampo ng mahigit 50 sundalong Kastila na patuloy na nakipaglaban sa mga Filipino kahit idineklarang tapos na ang digmaan noong Hunyo 1898 .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 24,
+          "end": 24,
+          "text": "Filipino"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "561",
+    "sentence": "MANILA - Tinutulan ni Senate President Pro - Tempore Jinggoy Estrada nitong Biyernes ang Unified Contract Scheme na nakatakdang ipatupad ng Saudi Arabia dahil magreresulta ito sa karagdagang gastusin sa mga overseas Filipino workers ( OFWs ) .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 31,
+          "end": 33,
+          "text": "overseas Filipino workers"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 35,
+          "end": 35,
+          "text": "OFWs"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "564",
+    "sentence": "= Pagbuwag sa Road Board iginiit sa Kamara =",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 7,
+          "end": 7,
+          "text": "Kamara"
+        }
+      }
+    ]
+  },
+  {
+    "id": "567",
+    "sentence": "Ang Pilipinas ay kabilang sa mga bansa na kasama sa tinatawag na \" Pacific Ring of Fire , \" kung saan makararanas ng madalas na paglindol at pagsabog ng mga bulkan .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 1,
+          "end": 1,
+          "text": "Pilipinas"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "571",
+    "sentence": "Ayon kina Reps . Ferdinand Martin Romualdez ( Leyte ) , Abraham Mitra ( Palawan ) at Joel Villanueva ( Cibac ) , hindi dapat magpadala ang Pilipinas sa \" diplomatic pressure \" upang hayaan na makalampas ang mga mangingisdang Vietnamese sa karumal - dumal na pagsasamantala sa likas na kayamanan ng bansa .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "LOC",
+          "start": 20,
+          "end": 20,
+          "text": "Cibac"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 20,
+          "end": 20,
+          "text": "Cibac"
+        }
+      },
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 4,
+          "end": 6,
+          "text": "Ferdinand Martin Romualdez"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 5,
+          "end": 6,
+          "text": "Martin Romualdez"
+        }
+      },
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 39,
+          "end": 40,
+          "text": "mangingisdang Vietnamese"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 40,
+          "end": 40,
+          "text": "Vietnamese"
+        }
+      }
+    ]
+  },
+  {
+    "id": "572",
+    "sentence": "Ang mga kinasuhan sa Provincial Prosecutor 's Office sa Lanao del Norte Lanao ng double murder , robbery - in - band at arson ay sina Abdulrahman Macapaar , alias Commander Bravo , at Umbra Kato .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 9,
+          "end": 12,
+          "text": "Lanao del Norte Lanao"
+        }
+      }
+    ]
+  },
+  {
+    "id": "576",
+    "sentence": "= Pagpapanatili ng VAT sa langis ' unpopular but right ' - Malacanang =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 12,
+          "end": 12,
+          "text": "Malacanang"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "580",
+    "sentence": "Pinayuhan din nina party - list Reps . Mujiv Hataman ( Anak Mindanao ) at Joel Villanueva ( Citizens Battle Against Corruption ) ang mga senador na kumukuwestyon sa proyekto na magsampa ng kaso sa Office of the Ombudsman kung talagang may anomalya rito .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 35,
+          "end": 38,
+          "text": "Office of the Ombudsman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "581",
+    "sentence": "Kinumpirma ni Sulu provincial police director Senior Supt . Julasirim Kasim ang paglaya ni Valderama sa kamay ng armadong grupo na pinapaniwalaang Abu Sayyaf group .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 22,
+          "end": 23,
+          "text": "Abu Sayyaf"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 22,
+          "end": 24,
+          "text": "Abu Sayyaf group"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 2,
+          "end": 2,
+          "text": "Sulu"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 9,
+          "end": 10,
+          "text": "Julasirim Kasim"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "584",
+    "sentence": "= Pagtaas ng presyo ng pandesal , pinapipigil sa Senado =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 9,
+          "end": 9,
+          "text": "Senado"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "591",
+    "sentence": "Sa pagsipi sa Rules of Court , inihayag ng SC na , \" no person charged with capital offense or offense punishable with reclusion perpetua or life imprisonment shall be admitted to bail when evidence of guilt is strong , regardless of the state of the criminal action . \"",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 9,
+          "end": 9,
+          "text": "SC"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "595",
+    "sentence": "= Information campaign inilunsad para sa mga Pinoy sa Jeddah =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 7,
+          "end": 7,
+          "text": "Pinoy"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "600",
+    "sentence": "Sinabi naman ni ( Ignacio ) Arroyo na posibleng ang pulong noong Lunes ay ipinatawag ni KAMPI president at Interior Sec . Rolando Puno .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 16,
+          "end": 16,
+          "text": "KAMPI"
+        }
+      }
+    ]
+  },
+  {
+    "id": "602",
+    "sentence": "Mula sa San Francisco , tutulak ang grupo ng Pangulo sa Fresno , California , na four - hour drive mula sa San Francisco . Dito ay dadalo sa isang misa si Gng Arroyo at makikipag - usap sa mga Filipino community bago magtutungo sa Washington D.C. upang makipagpulong kay Bush .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 32,
+          "end": 33,
+          "text": "Gng Arroyo"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 33,
+          "end": 33,
+          "text": "Arroyo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "608",
+    "sentence": "Subalit hindi nagamit ni Madrigal ang taktika nitong Miyerkules dahil nakasaad sa patakaran ng CA na walang bisa ang Section 20 sa huling araw ng sesyon ng Kongreso .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 14,
+          "end": 14,
+          "text": "CA"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 27,
+          "end": 27,
+          "text": "Kongreso"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "613",
+    "sentence": "\" Well , it is [ now ] the call of Congress ... It 's up to the Senate and the House of Representatives to look into the said matter of postponing the ARMM elections , \" aniya . - GMANews . TV",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 21,
+          "end": 23,
+          "text": "House of Representatives"
+        }
+      }
+    ]
+  },
+  {
+    "id": "618",
+    "sentence": "Nakataas ang Storm Signal No 2 sa Isabela , Cagayan , Calayan Group of Islands , Apayao , at Batanes .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 7,
+          "end": 7,
+          "text": "Isabela"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 7,
+          "end": 9,
+          "text": "Isabela , Cagayan"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 9,
+          "end": 9,
+          "text": "Cagayan"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "620",
+    "sentence": "\" Dapat pag - usapan ang mga problema upang magkaroon ng tunay na kapayapaan sa rehiyon ng Mindanao . Hindi pwedeng idaan sa dahas ang pamamaraan , lalong hindi tayo magkakaintindihan , \" ayon kay Ampatuan .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 17,
+          "end": 17,
+          "text": "Mindanao"
+        }
+      }
+    ]
+  },
+  {
+    "id": "621",
+    "sentence": "Nanindigan din ang ABS - CBN sa kanilang pahayag na hindi magbibigay ng \" ransom \" sa mga dumukot sa kanilang mga emplyeado . Sinasabing P10 milyon ang hinihingi ng Abu Sayyaf .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 3,
+          "end": 5,
+          "text": "ABS - CBN"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "624",
+    "sentence": "MANILA - Iniutos ni Pangulong Gloria Macapagal Arroyo sa Armed Forces at Philippine National Police na gawin ang lahat ng paraan upang hanapin ang \" nawawalang \" television news crew na pinapangunahan ni broadcast journalist Cecilia Victoria \" Ces \" Orena - Drilon sa Sulu .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 4,
+          "end": 7,
+          "text": "Pangulong Gloria Macapagal Arroyo"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 5,
+          "end": 7,
+          "text": "Gloria Macapagal Arroyo"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 0,
+          "end": 0,
+          "text": "MANILA"
+        }
+      }
+    ]
+  },
+  {
+    "id": "627",
+    "sentence": "MANILA - May bagong trabaho ang tinaguriang \" trouble shooter \" ng Malacanang na si dating Presidential Chief of Staff Sec . Michael \" Mike \" Defensor na natalo sa senatorial race noong May 2007 .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 24,
+          "end": 26,
+          "text": "Mike \" Defensor"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 22,
+          "end": 26,
+          "text": "Michael \" Mike \" Defensor"
+        }
+      }
+    ]
+  },
+  {
+    "id": "629",
+    "sentence": "Hinikayat din ni Drilon ang mga senador na muling buksan ang imbestigasyon ng Northrail projects .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 6,
+          "end": 6,
+          "text": "senador"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "632",
+    "sentence": "Mula nang itayo ang T-3 ng NAIA noong 1997 ay nabalot na ito ng problemang legal na umabot pa sa pandaigdigang korte . Kinuwestyon rin ang kalidad at katatagan ng pasilidad bago ito binuksan sa publiko nitong Hunyo .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 4,
+          "end": 4,
+          "text": "T-3"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "633",
+    "sentence": "Sa text message na ipinadala sa GMANews . TV , sinabi ni Maj . Armand Rico ng AFP Eastern Mindanao Command , na machine gun lamang ang ginamit ng eroplano ng militar at walang missile o kahit anong bomba .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 17,
+          "end": 20,
+          "text": "AFP Eastern Mindanao Command"
+        }
+      }
+    ]
+  },
+  {
+    "id": "638",
+    "sentence": "\" Once na ginalaw natin iyon or once na ang barko ay gumaan o mabawasan ng laman , ay baka lalong tumuluy - tuloy sa ilalim , \" pahayag ng opisyal na nangangamba rin sa posibleng pagtagas ng langis ..",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 30,
+          "end": 30,
+          "text": "opisyal"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "642",
+    "sentence": "= Osmena mibalibad sa gihangyo sa Interpol nga P1.7 M =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 1,
+          "end": 1,
+          "text": "Osmena"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 6,
+          "end": 6,
+          "text": "Interpol"
+        }
+      }
+    ]
+  },
+  {
+    "id": "649",
+    "sentence": "Sa ulat ni GMA news reporter JP Soriano sa Saksi nitong Martes , sinabi nito na ang Pasig Ferry ay bumibiyahe mula Pasig patungong Makati , Mandaluyong at Manila .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 9,
+          "end": 9,
+          "text": "Saksi"
+        }
+      }
+    ]
+  },
+  {
+    "id": "659",
+    "sentence": "Si Roxas ang nagponente ng desisyon ng CA noong July 23 na nagsasabing walang hurisdiksyon ang Securities and Exchange Commission upang makialam sa proxy votes na pumabor sa mga Lopez sa board meeting ng Meralco .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 29,
+          "end": 29,
+          "text": "Lopez"
+        }
+      }
+    ]
+  },
+  {
+    "id": "660",
+    "sentence": "Sa oras na ito , 20 tren ang bibiyahe upang makapagsakay ng maraming pasahero .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 13,
+          "end": 13,
+          "text": "pasahero"
+        }
+      }
+    ]
+  },
+  {
+    "id": "661",
+    "sentence": "MANILA - Inamin ni Presidential Commission on Good Governance ( PCGG ) chairman Camilo Sabio nitong Martes na isang abogado ni First Gentleman Jose Miguel Arroyo ang humikayat sa kanya na kausapin ang kanyang kapatid na mahistrado kaugnay sa kaso ng Manila Electric Co ( Meralco ) at Government Service Insurance System ( GSIS ) .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 4,
+          "end": 8,
+          "text": "Presidential Commission on Good Governance"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 10,
+          "end": 10,
+          "text": "PCGG"
+        }
+      }
+    ]
+  },
+  {
+    "id": "662",
+    "sentence": "Pinaalalahan ng LTFRB ang mga tsuper na lalabagin nila ang nakasaad sa kanilang prangkisa kapag inabandona ang ruta ng kanilang mga biyahe .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 5,
+          "end": 5,
+          "text": "tsuper"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "664",
+    "sentence": "= Bise alkalde sa Lanao itinumba - report =",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 1,
+          "end": 2,
+          "text": "Bise alkalde"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "666",
+    "sentence": "\" But I told them that is not the case . The military action is based on their ( MILF ) action in Takudok area . The military were there to protect the civilians and properties because they might commit arson , \" ayon kay Sealana . - GMANews . TV",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 27,
+          "end": 27,
+          "text": "military"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "668",
+    "sentence": "Maliban sa mga guro at mag - aaral , sinalubong din si Lapus sa Batasan Hills National High School ng pakiusap ng mga faculty members na kasapi ng Alliance of Concerned Teachers ( ACT ) na tugunan ang kanilang kahilingan na dagdagan ang kanilang sweldo dahil na rin sa pagtaas ng presyo ng mga bilihin .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "ORG",
+          "start": 28,
+          "end": 34,
+          "text": "Alliance of Concerned Teachers ( ACT )"
+        },
+        "predicted": {
+          "type": "ORG",
+          "start": 28,
+          "end": 31,
+          "text": "Alliance of Concerned Teachers"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 3,
+          "end": 3,
+          "text": "guro"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 5,
+          "end": 7,
+          "text": "mag - aaral"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 33,
+          "end": 33,
+          "text": "ACT"
+        }
+      }
+    ]
+  },
+  {
+    "id": "674",
+    "sentence": "Sinabi pa sa ulat na papangalanan ni Gng Arroyo ang isa pang bagong Comelec commissioner sa mga susunod na araw . - GMANews . TV",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 7,
+          "end": 8,
+          "text": "Gng Arroyo"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 8,
+          "end": 8,
+          "text": "Arroyo"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 13,
+          "end": 14,
+          "text": "Comelec commissioner"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "677",
+    "sentence": "\" Yes of course , that is beneficial . That has been part of the C-5 master plan for more than 10 years . It will connect both first and second districts of Paranaque to Las Pinas and Cavite to the South and Makati , Taguig , Pateros , Pasig , Quezon City , etc . to the Northeast , \" paliwanag ni Golez .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 51,
+          "end": 52,
+          "text": "Quezon City"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 49,
+          "end": 52,
+          "text": "Pasig , Quezon City"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 33,
+          "end": 33,
+          "text": "Paranaque"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 41,
+          "end": 41,
+          "text": "South"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 49,
+          "end": 49,
+          "text": "Pasig"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 58,
+          "end": 58,
+          "text": "Northeast"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "688",
+    "sentence": "Ngunit ang gintong medalya na nakuha ni Cerdena ay hindi naisama sa talaan ng mga medalyang napanalunan ng Pilipinas dahil ang bowling na kanyang nilahukan ay kabilang lamang sa demonstration sport at hindi kasama sa official event .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 18,
+          "end": 18,
+          "text": "Pilipinas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "689",
+    "sentence": "\" In verifying the generation costs , the ERC strictly adhered to the principle that only reasonable generation costs should be recovered from electricity consumers , consistent with the provisions of the Electric Power Industry Reform Act ( EPIRA ) , \" paliwanag ni ERC Chairperson Zenaida G. Cruz - Ducut .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 8,
+          "end": 8,
+          "text": "ERC"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 32,
+          "end": 36,
+          "text": "Electric Power Industry Reform Act"
+        }
+      }
+    ]
+  },
+  {
+    "id": "690",
+    "sentence": "Ayon kay Rudy Dianalan , hindi maganda ang magiging resulta ng unified contract at magdudulot ng dagdag na pabigat sa gastusin ng mga OFW .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 23,
+          "end": 23,
+          "text": "OFW"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "691",
+    "sentence": "\" ' Frank ' is expected to enhance the southwest monsoon and bring rains over the rest of Mindanao and Visayas and later to Southern Luzon . Residents in low - lying areas and near mountain slopes are advised to take all the necessary precautions against possible flashfloods and landslides , \" pahayag ng Pagasa .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 24,
+          "end": 26,
+          "text": "Southern Luzon ."
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 24,
+          "end": 25,
+          "text": "Southern Luzon"
+        }
+      }
+    ]
+  },
+  {
+    "id": "693",
+    "sentence": "Sa kanyang counter - affidavit , sinabi ni Lozada na isinauli niya ang hinahanap na pera sa Philippine Army , isa sa mga stakeholders sa proyekto .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 22,
+          "end": 22,
+          "text": "mga"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "694",
+    "sentence": "\" Then there would be actual duplication , in which case the Ethics committee will be justified in dismissing it . Bakit mo pa didinggin kung ang kakalabasan niya ay rekomendasyon sa Ombudsman ? Kung nag - file na sa Ombudsman , e di wala nang katuturan pa na hihingi ka pa ng rekomendasyon sa Ombudsman , \" pahabol ng mambabatas . - GMANews . TV",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 12,
+          "end": 13,
+          "text": "Ethics committee"
+        }
+      }
+    ]
+  },
+  {
+    "id": "695",
+    "sentence": "Bukod sa pagpapatigil sa paniningil sa Slex , inatasan ng korte ang PNCC na ilipat sa pamahalaan ang lahat ng kanilang gamit at ari - arian . Hindi naman nakasaad sa desisyon ano ang dapat gawin sa nasingil na fees ng PNCC .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 6,
+          "end": 6,
+          "text": "Slex"
+        }
+      }
+    ]
+  },
+  {
+    "id": "696",
+    "sentence": "Kinilala ni Supt . Myrna Reyes , hepe ng Hagonoy police , ang mga sumuko na sina Noel Cabalida , 35 , Francis Dela Cruz , 30 at Reynaldo De Guzman , 18 , pawang residente ng Brgy . San Agustin , Hagonoy .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 39,
+          "end": 42,
+          "text": "San Agustin , Hagonoy"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 39,
+          "end": 40,
+          "text": "San Agustin"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 9,
+          "end": 9,
+          "text": "Hagonoy"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 42,
+          "end": 42,
+          "text": "Hagonoy"
+        }
+      }
+    ]
+  },
+  {
+    "id": "698",
+    "sentence": "Iginiit ni Lozada na dapat ituloy ang imbestigasyon sa ZTE deal lalo na sa aspeto ng katiwalian .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 9,
+          "end": 9,
+          "text": "ZTE"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "704",
+    "sentence": "MANILA - Sapat na batayan ang pinakabagong insidente na kinasangkutan ng isa na namang barko ng Sulpicio Lines Inc . sa Iloilo upang suspindihin ng pamahalaan ang prangkisa ng kumpaya na mag - operate , ayon sa mga kamag - anak ng mga pasaherong nasawi sa trahedya ng MV Princess of the Stars .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 16,
+          "end": 19,
+          "text": "Sulpicio Lines Inc ."
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "706",
+    "sentence": "Ito na ang pinakamaraming naaprubahan ng CA sa loob ng isang araw .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 6,
+          "end": 6,
+          "text": "CA"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "709",
+    "sentence": "Naniniwala naman si Navarro na ang bagong posisyon ay pabuya pa rin kay Neri dahil sa patuloy nitong pananahimik upang hindi idawit sa kontrobersyal na $ 329.48-milyong national broadband network ( NBN ) project si Gng Arroyo .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 13,
+          "end": 13,
+          "text": "Neri"
+        }
+      }
+    ]
+  },
+  {
+    "id": "711",
+    "sentence": "Sa hiwalay na panayam sa telepono , itinanggi ni Atty . John Reo Bautista , pinuno ng Operations and Surveillance ng POEA , ang bintang ni Valera .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 17,
+          "end": 19,
+          "text": "Operations and Surveillance"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "712",
+    "sentence": "Gagawa din umano ng sulat ang mga OFWs na kanilang ipadadala sa pamahalaan ng Pilipinas upang hilingin kay Pangulong Gloria Macapagal Arroyo na pigilin ang pagpapatupad ng bagong patakaran ng Sanarcom .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 14,
+          "end": 14,
+          "text": "Pilipinas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "715",
+    "sentence": "Sasabak sa semifinal matches sina Rivera , Estimar at Mariano sa Sabado .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "PER",
+          "start": 7,
+          "end": 7,
+          "text": "Estimar"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 7,
+          "end": 7,
+          "text": "Estimar"
+        }
+      }
+    ]
+  },
+  {
+    "id": "718",
+    "sentence": "32 . Samson , Analita",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 2,
+          "end": 4,
+          "text": "Samson , Analita"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 2,
+          "end": 2,
+          "text": "Samson"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 4,
+          "end": 4,
+          "text": "Analita"
+        }
+      }
+    ]
+  },
+  {
+    "id": "724",
+    "sentence": "Ayon kay Senior Superintendent Julasirim Kasim , hindi nakipag - ugnayan sa pulisya ang grupo ni Orena- Drilon nang dumating sa Sulu . Hindi rin umano humingi ng military escort ang grupo .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 4,
+          "end": 5,
+          "text": "Julasirim Kasim"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "733",
+    "sentence": "MANILA - Pinayuhan ni Senate Minority Leader Aquilino Pimentel Jr . , nitong Huwebes si Pangulong Gloria Macapagal - Arroyo na huwag magbabad sa panonood ng Olympics games sa Beijing , China at halip ay umuwi kaagad sa bansa upang harapin ang lumalalang sitwasyon sa Mindanao .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 15,
+          "end": 19,
+          "text": "Pangulong Gloria Macapagal - Arroyo"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 16,
+          "end": 19,
+          "text": "Gloria Macapagal - Arroyo"
+        }
+      },
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 29,
+          "end": 31,
+          "text": "Beijing , China"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 29,
+          "end": 29,
+          "text": "Beijing"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 31,
+          "end": 31,
+          "text": "China"
+        }
+      }
+    ]
+  },
+  {
+    "id": "735",
+    "sentence": "Sa ngayon ay umaasa ang biktima na mabigyan ng hustisya ang kanyang sinapit habang naghihintay ng tulong sa mga Pilipino na makapagbigay ng pambili ng brace para makakilos ng maayos . GMANews . TV",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 19,
+          "end": 19,
+          "text": "Pilipino"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "736",
+    "sentence": "Sa Metro Manila , inutos ni Maj . Gen . Arsenio Arugar ng National Capital Region Command ang pagbiyahe ng mga military truck upang tumulong sa paghatid sa mga na - stranded na pasahero .",
+    "errors": [
+      {
+        "category": "type_error",
+        "gold": {
+          "type": "PER",
+          "start": 1,
+          "end": 2,
+          "text": "Metro Manila"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 1,
+          "end": 2,
+          "text": "Metro Manila"
+        }
+      }
+    ]
+  },
+  {
+    "id": "739",
+    "sentence": "Ang desisyon ng CA ay pagpapatibay sa naunang desisyon ng ipinalabas ng Chicago Immigration Judge na sinuportahan ng Board of Immigration Appeals .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 3,
+          "end": 3,
+          "text": "CA"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 12,
+          "end": 14,
+          "text": "Chicago Immigration Judge"
+        }
+      }
+    ]
+  },
+  {
+    "id": "741",
+    "sentence": "MANILA - Isinulong ng isang mambabatas sa Kamara de Representantes na patawan ng 20 porsyentong \" excise tax \" ang mga non - alcoholic at carbonated beverages katulad ng softdrinks at energy drinks upang tumaas ang presyo nito at mapilitan ang mga Filipino na bawasan ang pag - inom ng nasabing produkto na nagpapalala umano sa mga sakit tulad ng diabetes .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 7,
+          "end": 9,
+          "text": "Kamara de Representantes"
+        }
+      }
+    ]
+  },
+  {
+    "id": "747",
+    "sentence": "= Kasunduan sa MILF tuluyang inabandona ng Palasyo =",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 7,
+          "end": 7,
+          "text": "Palasyo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "750",
+    "sentence": "\" The figure is still low considering that drivers are working 17 hours daily , \" Mendoza patungkol sa P220 kita ng tsuper sa isang araw .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 16,
+          "end": 16,
+          "text": "Mendoza"
+        },
+        "predicted": {
+          "type": "PER",
+          "start": 15,
+          "end": 16,
+          "text": "\" Mendoza"
+        }
+      }
+    ]
+  },
+  {
+    "id": "755",
+    "sentence": "Sinabi ng kongresista na batay sa ginawa niyang pakikipag - usap sa mga magsasaka , napag - alaman niya na ang palay na basa ay binibili ng P10 bawat kilo , samantalang P13 bawat kilo naman kapag tuyo .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 2,
+          "end": 2,
+          "text": "kongresista"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "759",
+    "sentence": "Nakasaad din sa desisyon na itinuturing \" flight risk \" ang senador .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 11,
+          "end": 11,
+          "text": "senador"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "760",
+    "sentence": "Ang tatlong miyembro ng pamilya Pano ay mula sa bayan ng Pikit kung saan 71,967 sibilyan ang lumikas .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 10,
+          "end": 11,
+          "text": "ng Pikit"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 11,
+          "end": 11,
+          "text": "Pikit"
+        }
+      }
+    ]
+  },
+  {
+    "id": "763",
+    "sentence": "\" I have already instructed the municipal health office to bring the bodies to funeral homes , so that they would be ready for pick - up once the Sulpicio vessel arrives , \" ayon sa alkalde . - GMANews . TV",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "PER",
+          "start": 36,
+          "end": 36,
+          "text": "alkalde"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "764",
+    "sentence": "Sa ulat ng Associated Press , 10 tao ang nalunod nang umapaw ang Rifao River at inanod ang tatlong bahay sa South Upi sa Maguindanao .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 21,
+          "end": 21,
+          "text": "South"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 21,
+          "end": 22,
+          "text": "South Upi"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 3,
+          "end": 4,
+          "text": "Associated Press"
+        }
+      }
+    ]
+  },
+  {
+    "id": "768",
+    "sentence": "Sinabi ni Enrile na mahigit P3.2 bilyon ang kanyang naipadagdag para sa iba't ibang proyekto kabilang ang medical assistance sa indigent patients sa Philipine Hearth Center , Lung Center , National Kidney Institute , Philippine Children 's Medical Center at Philippine General Hospital .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "LOC",
+          "start": 34,
+          "end": 38,
+          "text": "Philippine Children 's Medical Center"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 23,
+          "end": 38,
+          "text": "Philipine Hearth Center , Lung Center , National Kidney Institute , Philippine Children 's Medical Center"
+        }
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 23,
+          "end": 25,
+          "text": "Philipine Hearth Center"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 27,
+          "end": 28,
+          "text": "Lung Center"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 30,
+          "end": 32,
+          "text": "National Kidney Institute"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "LOC",
+          "start": 40,
+          "end": 42,
+          "text": "Philippine General Hospital"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "769",
+    "sentence": "\" We are Filipinos born and raised in Mindanao . We deserve to know exactly what the government negotiators promised the MILF , and precisely what the MILF pledged in return ... It is bad enough negotiators never consulted us from the start . Now , it turns out that some of our villages were apparently reduced as bargaining chips in the talks , \" pagtatapos niya . - Fidel Jimenez , GMANews . TV",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 10,
+          "end": 10,
+          "text": "We"
+        },
+        "predicted": null
+      },
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 20,
+          "end": 20,
+          "text": "the"
+        },
+        "predicted": null
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "LOC",
+          "start": 8,
+          "end": 8,
+          "text": "Mindanao"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 21,
+          "end": 21,
+          "text": "MILF"
+        }
+      },
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 27,
+          "end": 27,
+          "text": "MILF"
+        }
+      }
+    ]
+  },
+  {
+    "id": "772",
+    "sentence": "Ang dalawa ay dinakip sa bahay ng isang Aristeo Ilao , brgy chairman ng Sampaloc 2 , ng mga operatiba na pinangunahan ni Chief Insp . Jess Kabigting .",
+    "errors": [
+      {
+        "category": "boundary_error",
+        "gold": {
+          "type": "PER",
+          "start": 8,
+          "end": 9,
+          "text": "Aristeo Ilao"
+        },
+        "predicted": {
+          "type": "LOC",
+          "start": 9,
+          "end": 9,
+          "text": "Ilao"
+        }
+      }
+    ]
+  },
+  {
+    "id": "776",
+    "sentence": "Tumanggi naman si Senate Minority Floor Leader Aquilino Pimentel Jr na magbigay ng komento sa paghahain ng reklamo laban kay Villar .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "PER",
+          "start": 20,
+          "end": 20,
+          "text": "Villar"
+        }
+      }
+    ]
+  },
+  {
+    "id": "778",
+    "sentence": "Sa ulat ng GMA Flash report nitong Miyerkules , sinabi ni ERC executive director III Atty . Francis Juan na ang dagdag na singil ng Meralco ay upang mabawi ng kumpanya ang lugi noong Agosto 2006 hanggang Mayo 2007 .",
+    "errors": [
+      {
+        "category": "missed",
+        "gold": {
+          "type": "ORG",
+          "start": 11,
+          "end": 11,
+          "text": "ERC"
+        },
+        "predicted": null
+      }
+    ]
+  },
+  {
+    "id": "781",
+    "sentence": "Una rito , sinabi ni Cebu Rep . Eduardo Gullas , kasapi ng House contingent sa CA , na hindi pa nila nasusuri ang mga bagong opisyal ng Comelec na sina Commissioners Moslemen Macarambon , Leonardo Leonida at Lucenito Tagle .",
+    "errors": [
+      {
+        "category": "spurious",
+        "gold": null,
+        "predicted": {
+          "type": "ORG",
+          "start": 28,
+          "end": 28,
+          "text": "Comelec"
+        }
+      }
+    ]
+  }
+]

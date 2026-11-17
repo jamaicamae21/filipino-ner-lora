@@ -1,0 +1,11 @@
+Figure 1. Entity-level precision, recall, and F1-score of the tuned CRF baseline on the Filipino NER test set.
+
+Figure 2. Validation entity-level F1-score across nine L1 and L2 regularization configurations. The outlined cell indicates the selected configuration.
+
+Figure 3. Distribution of CRF prediction errors under a mutually exclusive greedy span-matching taxonomy (372 classified error events).
+
+Figure 4. Entity-type misclassification counts for exact-span predictions with incorrect entity labels (15 type errors). Correct predictions and other error categories are excluded.
+
+Figure 5. Distribution of unmatched missed and spurious entities across PER, ORG, and LOC categories.
+
+Figure 6. Comparison of strict IOB2 entity-level F1-score between validation and test sets for the selected CRF model.

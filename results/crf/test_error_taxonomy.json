@@ -1,0 +1,11 @@
+{
+  "method": "greedy_span_matching",
+  "counts": {
+    "correct": 1325,
+    "spurious": 118,
+    "missed": 180,
+    "boundary_error": 59,
+    "type_error": 15
+  },
+  "sentences_with_errors": 266
+}
