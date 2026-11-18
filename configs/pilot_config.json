@@ -1,0 +1,43 @@
+
+{
+    "seed": 42,
+    "max_epochs": 15,
+    "batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "optimizer": "adamw",
+    "max_grad_norm": 1.0,
+    "early_stopping": false,
+
+    "models": {
+        "xlm_roberta": {
+            "model_name": "FacebookAI/xlm-roberta-base",
+            "dataset_path": "data/processed/xlm_roberta",
+            "target_modules": ["query", "value"]
+        },
+        "mdeberta": {
+            "model_name": "microsoft/mdeberta-v3-base",
+            "dataset_path": "data/processed/mdeberta",
+            "target_modules": ["query_proj", "value_proj"]
+        },
+        "sealion_modernbert": {
+            "model_name": "aisingapore/SEA-LION-ModernBERT-300M",
+            "dataset_path": "data/processed/sealion_modernbert",
+            "target_modules": ["Wqkv"]
+        }
+    },
+
+    "lora": {
+        "r": 8,
+        "alpha": 16,
+        "dropout": 0.1,
+        "bias": "none"
+    },
+
+    "evaluation": {
+        "metric": "entity_level_f1",
+        "checkpoint_selection": "best_validation_f1",
+        "evaluate_test": false
+    }
+}

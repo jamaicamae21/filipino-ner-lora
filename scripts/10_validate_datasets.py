@@ -4,6 +4,11 @@ from collections import Counter
 
 from datasets import load_from_disk
 
+from datasets.features import features
+
+# Compatibility mapping for legacy serialized List features
+features._FEATURE_TYPES["List"] = features.Sequence
+
 # Set project paths
 project_dir = Path(__file__).resolve().parents[1]
 processed_dir = project_dir / "data" / "processed"

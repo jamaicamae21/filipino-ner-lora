@@ -1,6 +1,10 @@
 
 from datasets import load_dataset
+from datasets.features import features
 from transformers import AutoTokenizer
+
+# Compatibility fix for legacy List feature metadata
+features._FEATURE_TYPES["List"] = features.Sequence
 
 # Load the dataset
 dataset = load_dataset("ljvmiranda921/tlunified-ner")

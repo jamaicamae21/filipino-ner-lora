@@ -2,7 +2,11 @@
 from pathlib import Path
 
 from datasets import load_dataset
+from datasets.features import features
 from transformers import AutoTokenizer
+
+# Compatibility fix for legacy List feature metadata
+features._FEATURE_TYPES["List"] = features.Sequence
 
 # Set project paths
 project_dir = Path(__file__).resolve().parents[1]
