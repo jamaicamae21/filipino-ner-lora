@@ -1,0 +1,9 @@
+Figure 1. Test-set precision, recall, and F1-score of CRF, XLM-R, mDeBERTa, and SEA-LION ModernBERT. Encoder values represent three-seed means; CRF is one run.
+
+Figure 2. Entity-level test F1-score for PER, ORG, and LOC across the four NER models.
+
+Figure 3. Test F1 across three random seeds for each encoder. Dots indicate individual runs, while diamonds and error bars represent the mean and sample standard deviation. CRF is excluded because repeated runs are unavailable.
+
+Figure 4. Exact-match true-positive, false-positive, and false-negative entity counts. Encoder counts are averaged across three seeds; CRF uses one run.
+
+Figure 5. Mean reported test evaluation time across three seeds for each encoder. CRF is excluded because its timing was measured using a different protocol.
