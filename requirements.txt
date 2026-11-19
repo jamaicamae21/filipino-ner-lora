@@ -7,10 +7,12 @@ accelerate
 evaluate
 seqeval
 scikit-learn
+sklearn-crfsuite
 pandas
 numpy
 matplotlib
 seaborn
+wordcloud
 jupyter
 ipykernel
 safetensors

@@ -16,8 +16,14 @@ from transformers import (
 )
 from peft import LoraConfig, TaskType, get_peft_model
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+# Make repository imports available when invoked by file path.
+if not __package__:
+    sys.path.insert(0, str(next(
+        parent for parent in Path(__file__).resolve().parents
+        if (parent / "src" / "project_paths.py").is_file()
+    )))
+
+from src.project_paths import ROOT
 
 from src.utils import (
     LABELS,
