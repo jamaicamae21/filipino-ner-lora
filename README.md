@@ -1,19 +1,19 @@
-# Filipino Named Entity Recognition with LoRA
+# Comparative Evaluation of Modern Multilingual Encoder Models for Filipino Named Entity Recognition
 
-Comparative evaluation of three multilingual encoder models fine-tuned using Low-Rank Adaptation (LoRA) for Filipino Named Entity Recognition (NER), alongside a feature-based Conditional Random Field (CRF) baseline.
+A comparative evaluation of three multilingual pretrained encoder models adapted using Low-Rank Adaptation (LoRA) for Filipino Named Entity Recognition (NER), alongside a feature-based Conditional Random Field (CRF) baseline.
 
 The study evaluates the following models:
 
-- **XLM-RoBERTa + LoRA**
-- **mDeBERTa + LoRA**
-- **SEA-LION ModernBERT + LoRA**
+- **XLM-RoBERTa-base + LoRA**
+- **mDeBERTa-v3-base + LoRA**
+- **SEA-LION ModernBERT-300M + LoRA**
 - **Conditional Random Field (CRF)** baseline
 
-The experiments examine entity-level recognition performance, model stability across random seeds, and prediction errors across different entity categories.
+The experiments examine entity-level recognition performance, consistency across random seeds, computational efficiency, and prediction errors across different entity categories.
 
 ## Dataset
 
-The study uses the [TLUnified-NER dataset](https://huggingface.co/datasets/ljvmiranda921/tlunified-ner), containing Filipino text annotated for named entity recognition.
+The study uses the [TLUnified-NER dataset](https://huggingface.co/datasets/ljvmiranda921/tlunified-ner), an annotated Tagalog news-domain dataset for named entity recognition.
 
 Three named entity categories are considered:
 
@@ -23,20 +23,20 @@ Three named entity categories are considered:
 | ORG | Organization |
 | LOC | Location |
 
-The dataset uses BIO tagging to identify entity boundaries and categories.
+The dataset uses the BIO (Beginning, Inside, Outside) tagging scheme to identify entity boundaries and categories.
 
-### Dataset distribution
+### Dataset Distribution
 
-| Split | Sentences |
-|---|---:|
-| Training | 6,252 |
-| Validation | 782 |
-| Test | 782 |
-| **Total** | **7,816** |
+| Split | Sentences | Percentage |
+|---|---:|---:|
+| Training | 6,252 | 80% |
+| Validation | 782 | 10% |
+| Test | 782 | 10% |
+| **Total** | **7,816** | **100%** |
 
 The same dataset splits are used for all four models to support consistent comparisons.
 
-Encoder-specific preprocessing applies each model's tokenizer and aligns word-level BIO annotations with the resulting tokenized sequences.
+Encoder-specific preprocessing applies each model's tokenizer and aligns word-level BIO annotations with the resulting subword sequences. The maximum sequence length is set to 256 tokens. The first subword retains the original BIO label, while continuation subwords and special tokens are assigned `-100` to exclude them from the training loss.
 
 ## Repository Structure
 
@@ -75,7 +75,7 @@ Some preprocessing and diagnostic scripts require access to the original Hugging
 
 All commands below should be executed from the repository root.
 
-## Recommended Execution Order
+## Experimental Workflow
 
 The following commands document the experimental workflow.
 
@@ -99,7 +99,7 @@ The preprocessing pipeline generates model-specific representations while preser
 
 ### 2. CRF Baseline
 
-The CRF baseline uses manually engineered word-level and contextual features.
+The CRF baseline uses manually engineered word-level and contextual features to perform sequence labeling.
 
 Prepare the CRF datasets:
 
@@ -135,13 +135,19 @@ CRF experiments use the same training, validation, and test splits as the encode
 
 ### 3. Encoder Training
 
-The three encoder models use a centralized training implementation with model-specific configurations.
+The three pretrained encoder models are independently adapted using LoRA. The pretrained backbone weights are mostly frozen, while the LoRA adapters and token-classification head are trainable.
 
-The final experiments use three random seeds:
+The final experiments use the following configuration:
 
-- `42`
-- `123`
-- `456`
+| Parameter | Setting |
+|---|---|
+| LoRA rank (r) | 8 |
+| LoRA alpha (α) | 16 |
+| LoRA dropout | 0.1 |
+| Maximum epochs | 20 |
+| Effective batch size | 16 |
+| Random seeds | 42, 123, 456 |
+| Maximum sequence length | 256 |
 
 Run the shared utility tests:
 
@@ -262,9 +268,7 @@ Generated figures are organized under `results/figures/`, including:
 - `confusion_matrices/`
 - `wordclouds/`
 
-Figures are exported in PNG, PDF, and SVG formats where supported.
-
-The word cloud script also exports entity frequency statistics to CSV.
+Figures are exported in PNG, PDF, and SVG formats where supported. The word cloud script also exports entity frequency statistics to CSV.
 
 For detailed script descriptions, input requirements, and output locations, see the [Scripts Guide](scripts/README.md).
 
@@ -276,36 +280,108 @@ A predicted entity is counted as correct only when its entity type and complete 
 
 The evaluation considers:
 
-- Overall entity-level precision
-- Overall entity-level recall
-- Overall entity-level F1-score
+- Overall entity-level precision, recall, and F1-score
 - Per-entity performance for PER, ORG, and LOC
-- Model performance across random seeds
-- Token-level confusion patterns
+- Encoder performance across three random seeds
+- Token-level BIO confusion patterns
 - Entity-level prediction errors
+- Computational efficiency, including training duration, peak GPU memory, and test-evaluation time
 
-The encoder experiments are conducted using three random seeds to assess performance variability.
+Encoder checkpoint selection uses custom validation entity-level F1-score and early stopping. Final encoder test predictions are evaluated using strict IOB2 sequence evaluation. This keeps checkpoint selection distinct from final test scoring.
 
-The CRF baseline is reported as a single-run experiment.
+The three encoder models are evaluated across three random seeds. The CRF baseline is reported as a single-run experiment.
 
 ## Experimental Results
 
-The following table summarizes the saved final test results.
+### Overall Entity-Level Performance
 
-| Model | Entity-Level Test F1 |
+The following table summarizes the final test results.
+
+| Model | Precision | Recall | F1-score |
+|---|---:|---:|---:|
+| CRF | **87.4%** | 83.9% | 85.62% |
+| XLM-RoBERTa + LoRA | 86.8% | **88.7%** | **87.75%** |
+| mDeBERTa + LoRA | 86.8% | 88.6% | 87.69% |
+| SEA-LION ModernBERT + LoRA | 83.6% | 87.6% | 85.56% |
+
+Encoder results represent the mean test F1-score across three random seeds. The CRF result is from a single run.
+
+XLM-RoBERTa and mDeBERTa achieved comparable leading F1-scores. XLM-RoBERTa obtained the highest mean F1-score and recall, while CRF achieved the highest precision.
+
+### Per-Entity Performance
+
+| Model | PER F1 | ORG F1 | LOC F1 |
+|---|---:|---:|---:|
+| XLM-RoBERTa + LoRA | 91.7% | **78.2%** | **88.7%** |
+| mDeBERTa + LoRA | **92.0%** | 78.1% | 87.9% |
+| SEA-LION ModernBERT + LoRA | 90.9% | 73.8% | 86.2% |
+| CRF | 90.6% | 76.5% | 83.5% |
+
+Person recognition achieved the strongest performance across the models, while organization recognition remained the most challenging entity category.
+
+### Performance Stability Across Seeds
+
+| Model | Mean F1-score | Standard Deviation |
+|---|---:|---:|
+| XLM-RoBERTa + LoRA | **87.75%** | ±0.15 percentage points |
+| mDeBERTa + LoRA | 87.69% | **±0.04 percentage points** |
+| SEA-LION ModernBERT + LoRA | 85.56% | ±0.37 percentage points |
+
+XLM-RoBERTa obtained the highest mean F1-score, while mDeBERTa showed the lowest variability across the three seeds. SEA-LION ModernBERT exhibited the highest variability.
+
+### Computational Efficiency
+
+The encoder efficiency measurements are summarized below.
+
+| Model | Training Time | Peak GPU Memory | Test Evaluation Time |
+|---|---:|---:|---:|
+| XLM-RoBERTa + LoRA | 20.93 min | **1.2754 GB** | **2.34 s** |
+| mDeBERTa + LoRA | 38.09 min | 1.4518 GB | 4.18 s |
+| SEA-LION ModernBERT + LoRA | **19.62 min** | 1.4477 GB | 3.68 s |
+
+SEA-LION ModernBERT had the shortest training time, while XLM-RoBERTa used the least peak GPU memory and achieved the fastest test evaluation.
+
+For the CRF baseline, the best-tuned configuration used `c1 = 0.01` and `c2 = 0.1`, achieving a validation F1-score of 87.07%.
+
+| CRF Measurement | Time |
 |---|---:|
-| CRF | 85.62% |
-| XLM-RoBERTa + LoRA | **87.75%** |
-| mDeBERTa + LoRA | 87.69% |
-| SEA-LION ModernBERT + LoRA | 85.56% |
+| Best-tuned configuration training | 19.01 s |
+| Average training time across nine configurations | 19.99 s |
+| Full hyperparameter tuning sweep | 179.87 s |
 
-**Note:** Encoder results represent the mean test F1-score across three random seeds. The CRF result is from a single run. Values are rounded to two decimal places.
+CRF timings are reported separately from encoder timings.
 
-XLM-RoBERTa and mDeBERTa achieved similar mean F1-scores, while SEA-LION ModernBERT performed close to the CRF baseline.
+## Error Analysis
 
-These results describe the observed performance on the selected dataset and experimental configurations.
+### Common Encoder Error Patterns
 
-Detailed metrics, per-entity results, and seed-level summaries are available in the `results/` directory.
+The token-level BIO confusion matrix analysis identified recurring prediction patterns across the encoder models:
+
+- False-positive organization predictions, where non-entity tokens were classified as ORG.
+- Entity tokens incorrectly classified as non-entities (`O`).
+- Organization-start labels (`B-ORG`) remained challenging across models.
+- Person recognition was generally strong across the encoder models.
+
+XLM-RoBERTa showed strong person and location recognition, with relatively few location misclassifications. mDeBERTa showed consistent performance across seeds, while SEA-LION ModernBERT exhibited greater variability in some entity-label predictions.
+
+### CRF Error Analysis
+
+The CRF confusion matrix showed that approximately 86% of token-level errors involved the `O` label, consisting of missed entity tokens and false entity predictions.
+
+The `B-ORG` label was the most challenging BIO label, with 77.1% correctly classified and 19.6% predicted as `O`.
+
+At the entity level, missed entities accounted for 48.4% of the recorded CRF error events, followed by spurious predictions (31.7%), boundary errors (15.9%), and entity-type errors (4.0%). ORG had the highest unmatched error count among the three entity categories.
+
+### Comparative Entity-Level Errors
+
+| Model | False Positives | False Negatives | Total Errors |
+|---|---:|---:|---:|
+| XLM-RoBERTa + LoRA | 213 | 178 | **391** |
+| mDeBERTa + LoRA | 214 | 179 | 393 |
+| CRF | 192 | 254 | 446 |
+| SEA-LION ModernBERT + LoRA | 270 | 196 | 466 |
+
+XLM-RoBERTa and mDeBERTa recorded the fewest total entity-level errors. CRF had the highest number of false negatives, while SEA-LION ModernBERT had the highest number of false positives.
 
 ## Saved Outputs
 
@@ -319,9 +395,7 @@ Archived CRF experimental artifacts are stored under:
 
 `results/crf_only/`
 
-CRF visualization scripts select a complete input set from either directory, prioritizing the active directory when all required files are available.
-
-This prevents combining incomplete or mismatched artifacts from different CRF experiments.
+CRF visualization scripts select a complete input set from either directory, prioritizing the active directory when all required files are available. This prevents combining incomplete or mismatched artifacts from different CRF experiments.
 
 ### Encoder Checkpoints
 
@@ -367,8 +441,18 @@ However, the saved model summaries, consolidated prediction tables, and existing
 
 These limitations concern the availability of saved experimental artifacts rather than the repository's script organization.
 
-## Project Scope
+## Project Scope and Contributions
 
-This repository supports research on parameter-efficient fine-tuning for Filipino Named Entity Recognition through a comparison of multilingual encoder models and a statistical CRF baseline.
+This study provides an empirical comparison of selected multilingual pretrained encoder models adapted using LoRA for Tagalog news-domain Named Entity Recognition.
 
-The experimental analysis focuses on recognition accuracy, performance consistency, and model-specific error patterns in a low-resource language setting.
+The main contributions include:
+
+1. A comparative evaluation of XLM-RoBERTa, mDeBERTa, and SEA-LION ModernBERT using a shared dataset and experimental setup.
+2. A feature-based CRF reference baseline for comparison with pretrained encoder models.
+3. An assessment of entity-level performance and consistency across random seeds.
+4. An analysis of model-specific prediction errors across PER, ORG, and LOC categories.
+5. A comparison of computational efficiency in terms of training time, peak GPU memory, and test-evaluation time.
+
+The study is limited to Tagalog news text and three entity categories. Generalizability to informal, code-switched, and other Filipino text domains remains unverified. The experiments also do not include a full fine-tuning comparison.
+
+Future work may explore additional Filipino text domains and entity categories, alternative LoRA configurations, full fine-tuning, and targeted data augmentation to improve organization entity recognition.
